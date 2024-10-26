@@ -6,7 +6,7 @@
     <string name="second_fragment_label">Second Fragment</string>
     <string name="next">Next</string>
     <string name="previous">Previous</string>
-
+    <string name="txt_im_ready">Estoy listo</string>
     <string name="lorem_ipsum">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
         volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
@@ -43,4 +43,22 @@
         libero vel nunc consequat, quis tincidunt nisl eleifend. Cras bibendum enim a justo luctus
         vestibulum. Fusce dictum libero quis erat maximus, vitae volutpat diam dignissim.
     </string>
+    <string name="txt_introduction_title">CREA TU GRUPO DE COMPRAS\nAHORRA\n Y DIVIERTETE!!!</string>
+    <string name="txt_intro_desc">Comparte tus compras con amigos y familiares,\n disfruta tus gustos y <b>!AHORRA EN GRANDE!</b></string>
+    <string name="txt_btn_login_with_google">Google</string>
+    <string name="txt_quick_access_google"> Acceso rápido con </string>
+    <string name="txt_quick_signup_google"> Registro rápido con </string>
+    <string name="txt_hint_email">Email </string>
+    <string name="txt_hint_pswd">Contraseña </string>
+    <string name="txt_hint_pswd_rep">Rep. Contraseña </string>
+    <string name="txt_btn_login">Acceder </string>
+    <string name="txt_btn_signup">Registrarme </string>
+    <string name="txt_btn_signup_google">Registrarme con Google</string>
+    <string name="txt_title_wizard_one">BIENVENIDO A JOIN2SAVE!!!</string>
+    <string name="txt_tile_wizard_one">Para ofrecerte una mejor experiencia de compra, \nindicanos tus intereses</string>
+    <string name="txt_interest_shoe">Calzado</string>
+    <string name="txt_title_wizard_two">CONECTA</string>
+    <string name="txt_tile_wizard_two">Busca o invita a amigos y familiares para acceder a las mejores ofertas y compartir los mejores precios</string>
+    <string name="txt_hint_search">Buscar amigos o familiares</string>
+    <string name="txt_user_name_tools">John Doe</string>
 </resources>
