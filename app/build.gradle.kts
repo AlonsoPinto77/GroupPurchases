@@ -89,4 +89,5 @@ dependencies {
 
     //lotties
     implementation (libs.lottie)
+    implementation(kotlin("script-runtime"))
 }

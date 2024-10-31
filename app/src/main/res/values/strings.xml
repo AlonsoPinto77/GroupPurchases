@@ -7,6 +7,7 @@
     <string name="next">Next</string>
     <string name="previous">Previous</string>
     <string name="txt_im_ready">Estoy listo</string>
+    <string name="txt_lets_go">Vamos!!!</string>
     <string name="lorem_ipsum">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam in scelerisque sem. Mauris
         volutpat, dolor id interdum ullamcorper, risus dolor egestas lectus, sit amet mattis purus
@@ -61,4 +62,8 @@
     <string name="txt_tile_wizard_two">Busca o invita a amigos y familiares para acceder a las mejores ofertas y compartir los mejores precios</string>
     <string name="txt_hint_search">Buscar amigos o familiares</string>
     <string name="txt_user_name_tools">John Doe</string>
+    <string name="txt_user_id_tools">#12345</string>
+    <string name="txt_article_arroz_demo">Arroz Extra 5Kg</string>
+    <string name="txt_article_arroz_price_group">Precio Grupal:     S/.23.90</string>
+    <string name="txt_article_arroz_price_particular">Precio Individual:S/.27.90</string>
 </resources>

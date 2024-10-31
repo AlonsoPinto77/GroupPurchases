@@ -43,4 +43,9 @@
         <item name="boxStrokeColor">#fff</item>
         <item name="boxStrokeWidth">4dp</item>
     </style>
+    <style name="roundedCornersImageView" parent="">
+
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50dp</item>
+    </style>
 </resources>

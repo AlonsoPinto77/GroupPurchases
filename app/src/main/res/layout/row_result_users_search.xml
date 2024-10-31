@@ -14,20 +14,61 @@
         app:layout_constraintTop_toTopOf="parent">
 
         <ImageView
-            android:id="@+id/imageView2"
+            android:id="@+id/imgUserProfilePic"
             android:layout_width="60dp"
             android:layout_height="60dp"
+            android:layout_marginTop="8dp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             tools:src="@drawable/icon_user" />
 
         <TextView
+            android:id="@+id/userSearchName"
             android:layout_width="wrap_content"
             android:layout_height="match_parent"
             android:layout_marginStart="32dp"
-            app:layout_constraintStart_toEndOf="@+id/imageView2"
+            android:layout_marginTop="16dp"
+            app:layout_constraintStart_toEndOf="@+id/imgUserProfilePic"
             app:layout_constraintTop_toTopOf="parent"
             tools:text="@string/txt_user_name_tools" />
+
+        <TextView
+            android:id="@+id/userSearchId"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="32dp"
+            android:layout_marginTop="8dp"
+            app:layout_constraintStart_toEndOf="@+id/imgUserProfilePic"
+            app:layout_constraintTop_toBottomOf="@+id/userSearchName"
+            tools:text="@string/txt_user_id_tools" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="16dp"
+            android:layout_marginEnd="16dp"
+            android:layout_marginBottom="16dp"
+            android:elevation="20dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    tools:src="@drawable/icon_add_user" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </androidx.cardview.widget.CardView>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
