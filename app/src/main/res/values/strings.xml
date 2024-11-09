@@ -64,6 +64,23 @@
     <string name="txt_user_name_tools">John Doe</string>
     <string name="txt_user_id_tools">#12345</string>
     <string name="txt_article_arroz_demo">Arroz Extra 5Kg</string>
+    <string name="txt_article_zapatilla_demo">Zapatillas Nike Air 97</string>
     <string name="txt_article_arroz_price_group">Precio Grupal:     S/.23.90</string>
-    <string name="txt_article_arroz_price_particular">Precio Individual:S/.27.90</string>
+    <string name="txt_article_arroz_price_particular">Precio Individual: S/.27.90</string>
+    <string name="txt_article_zapatilla_price_group">Precio Grupal:     S/.199.90</string>
+    <string name="txt_article_zapatilla_price_group_desc">S/.199.90</string>
+    <string name="txt_article_zapatilla_price_group_desc_condition">x Grupo de 5 personas</string>
+    <string name="txt_article_zapatilla_price_particular">Precio Individual: S/.245.90</string>
+    <string name="txt_article_zapatilla_price_particular_desc">\tÓ\nS/.245.90 \tx compra individual</string>
+    <string name="txt_article_search_hint">Buscar artículo</string>
+    <string name="txt_btn_group_purchase">Compra Grupal</string>
+    <string name="txt_btn_individual_purchase">Compra Individual</string>
+    <string name="textcomment_string">Lorem ipsum dolor sit amet consectetur. Non cursus vestibulum mauris ac enim. Egestas diam eu faucibus vitae scelerisque felis tellus.Condimentum dictum aliquet mauris ultricies volutpat in./nLorem ipsum dolor sit amet consectetur. Non cursus vestibulum mauris ac enim. Egestas diam eu faucibus vitae scelerisque felis tellus.Condimentum dictum aliquet mauris ultricies volutpat in. </string>
+    <string name="txt_article_description_label">Descripción del producto</string>
+    <string name="txt_fab_cart_desc">Añadir a la cesta</string>
+    <string name="txt_group_purchase_title">Compra Grupal</string>
+    <string name="txt_group_purchase_description">Selecciona a los amigos con quienes deseas compartir esta oferta</string>
+    <string name="txt_btn_send_invitation">Enviar Invitación</string>
+    <string name="txt_btn_automatch">Automatch</string>
+
 </resources>

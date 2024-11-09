@@ -50,7 +50,7 @@
         app:layout_constraintTop_toBottomOf="@+id/txtWizardTwoTile">
 
         <com.google.android.material.textfield.TextInputEditText
-            android:id="@+id/txtUserEmailInputEditText"
+            android:id="@+id/txtUserSearchInputEditText"
             android:layout_width="match_parent"
             android:layout_height="48dp"
             android:drawableStart="@drawable/icon_search"

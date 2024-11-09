@@ -44,8 +44,59 @@
         <item name="boxStrokeWidth">4dp</item>
     </style>
     <style name="roundedCornersImageView" parent="">
-
         <item name="cornerFamily">rounded</item>
-        <item name="cornerSize">50dp</item>
+        <item name="cornerSize">10%</item>
+    </style>
+
+    <style name="article_name_top">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="article_price_group">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_group_desc">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="android:textSize">@dimen/article_price_group_desc_text_dimen</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_group_tile">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen_tile</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_individual">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_name_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="article_price_individual_desc">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_ind_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextLabel" parent="TextAppearance.Design.Hint">
+        <item name="android:textSize">5sp</item>
+    </style>
+
+    <style name="article_name_top_detail">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_detail</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
     </style>
 </resources>
