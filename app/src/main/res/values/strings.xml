@@ -79,8 +79,23 @@
     <string name="txt_article_description_label">Descripción del producto</string>
     <string name="txt_fab_cart_desc">Añadir a la cesta</string>
     <string name="txt_group_purchase_title">Compra Grupal</string>
-    <string name="txt_group_purchase_description">Selecciona a los amigos con quienes deseas compartir esta oferta</string>
+    <string name="txt_group_purchase_description">Selecciona a los amigos con quienes deseas compartir esta oferta,\n\tconfirma tu compra, espera a los demás y listo, la compra se efectuará automáticamente!!!</string>
     <string name="txt_btn_send_invitation">Enviar Invitación</string>
     <string name="txt_btn_automatch">Automatch</string>
-
+    <string name="txt_btn_confirm_purchase">Confirmar compra</string>
+    <string name="txt_offer_accepted">Aceptó la oferta!!!</string>
+    <string name="txt_group_state_searching">Buscando...</string>
+    <string name="txt_group_state_waiting">Esperando confirmación de todos...</string>
+    <string name="txt_group_state_waiting_user_confirm">Esperando tu confirmación, confirma tu compra ahora.</string>
+    <string name="txt_group_state_ready">Grupo listo!!! Se procederá con la compra grupal</string>
+    <string name="txt_purchase_success">Compra exitosa!!!\nLa compra grupal se efectuó con exito!!!</string>
+    <string name="txt_purchase_failed">Hubo un error/nLa compra no se efectuó, intenta de nuevo</string>
+    <string name="txt_purchase_success_advice_tienda">Tu compra ha sido enviada al vendedor para alistarla, recuerda que te avisaremos cuando esté lista para recogerla en tienda</string>
+    <string name="txt_purchase_success_advice_delivery">Tu compra ha sido enviada al vendedor para alistarla, recuerda que te avisaremos cuando sea enviada a tu domicilio</string>
+    <string name="txt_purchase_id_demo">Id de Transacción 123456789</string>
+    <string name="txt_purchase_pick_date">Entrega:\t</string>
+    <string name="txt_purchase_pick_date_demo">Lunes 11 de Noviembre</string>
+    <string name="txt_purchase_pick_method">Envío:\t</string>
+    <string name="txt_purchase_price">Precio:\t</string>
+    <string name="txt_btn_back_to_home">Seguir Comprando!!!</string>
 </resources>

@@ -12,6 +12,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
         android:text="@string/txt_group_purchase_title"
+        style="@style/article_name_top_detail"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -24,6 +25,7 @@
         android:layout_marginTop="16dp"
         android:layout_marginEnd="8dp"
         android:gravity="center"
+        style="@style/introduction_desc_style"
         android:text="@string/txt_group_purchase_description"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -69,8 +71,8 @@
         android:layout_marginStart="16dp"
         android:layout_marginTop="8dp"
         android:layout_marginEnd="16dp"
-        android:layout_marginBottom="8dp"
-        app:layout_constraintBottom_toTopOf="@+id/btnSendInv"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/txtGroupState"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/txtUserSearchInv">
@@ -87,21 +89,32 @@
             tools:listitem="@layout/row_result_users_search" />
     </ScrollView>
 
+    <TextView
+        android:id="@+id/txtGroupState"
+        style="@style/group_state_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        app:layout_constraintBottom_toTopOf="@+id/btnAutoMatch"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="@string/txt_group_state_searching" />
+
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSendInv"
         android:layout_width="175dp"
-        android:layout_height="40dp"
+        android:layout_height="50dp"
         android:layout_marginEnd="16dp"
         android:layout_marginBottom="16dp"
         android:background="@drawable/btn_invitation_shape_round"
         android:gravity="center"
-        android:text="@string/txt_btn_send_invitation"
+        android:text="@string/txt_btn_confirm_purchase"
         android:textAllCaps="false"
         android:textColor="@color/white"
         android:textSize="13sp"
         android:textStyle="bold"
         app:backgroundTint="@color/blue_ready"
-        app:icon="@drawable/icon_send"
+        app:icon="@drawable/icon_confirm_purchase"
         app:iconGravity="textStart"
         app:iconPadding="0dp"
         app:iconSize="25dp"
@@ -111,7 +124,7 @@
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnAutoMatch"
         android:layout_width="175dp"
-        android:layout_height="40dp"
+        android:layout_height="50dp"
         android:layout_marginStart="16dp"
         android:layout_marginBottom="16dp"
         android:background="@drawable/btn_invitation_shape_round"

@@ -18,6 +18,12 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
     </style>
+    <style name="group_state_style">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/group_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
     <style name="login_register_specialist_text_google">
         <item name="android:textColor">@color/black</item>
         <item name="android:textSize">@dimen/alternative_text_dimen</item>
