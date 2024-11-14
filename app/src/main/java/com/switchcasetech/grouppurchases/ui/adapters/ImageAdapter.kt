@@ -39,9 +39,9 @@ class ImageAdapter(context: Context, var arrayList: ArrayList<String>) :
         var imageView: ImageView = itemView.findViewById<ImageView>(R.id.list_item_image)
     }
 
-    fun setOnItemClickListener(onItemClickListener: OnItemClickListener?) {
+    /*fun setOnItemClickListener(onItemClickListener: OnItemClickListener?) {
         this.onItemClickListener = onItemClickListener
-    }
+    }*/
 
     interface OnItemClickListener {
         fun onClick(imageView: ImageView?, path: String?)

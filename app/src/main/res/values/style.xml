@@ -105,4 +105,25 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">bold</item>
     </style>
+
+    <style name="information_purchase_title">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_detail</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="information_purchase_style">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_ind_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="loading_state_style">
+        <item name="android:textColor">@color/green_purchase</item>
+        <item name="android:textSize">@dimen/loading_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
 </resources>

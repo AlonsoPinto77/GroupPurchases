@@ -96,6 +96,9 @@
     <string name="txt_purchase_pick_date">Entrega:\t</string>
     <string name="txt_purchase_pick_date_demo">Lunes 11 de Noviembre</string>
     <string name="txt_purchase_pick_method">Envío:\t</string>
+    <string name="txt_purchase_pick_method_demo">Recojo en tienda</string>
+    <string name="txt_purchase_price_demo">S/. 199.90</string>
     <string name="txt_purchase_price">Precio:\t</string>
     <string name="txt_btn_back_to_home">Seguir Comprando!!!</string>
+    <string name="txt_loading_group">Alistando Compra</string>
 </resources>

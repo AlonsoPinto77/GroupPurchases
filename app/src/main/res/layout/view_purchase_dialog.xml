@@ -10,12 +10,12 @@
         android:layout_width="200dp"
         android:layout_height="200dp"
         android:layout_marginStart="8dp"
-        android:layout_marginTop="32dp"
+        android:layout_marginTop="128dp"
         android:layout_marginEnd="8dp"
-        app:lottie_rawRes="@raw/lottie_success"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_rawRes="@raw/lottie_success" />
 
     <TextView
         android:id="@+id/txtPurchaseConfirmMsg"
@@ -23,6 +23,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:gravity="center"
+        style="@style/information_purchase_title"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/purchase_state_anim"
@@ -34,6 +35,7 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="32dp"
         android:layout_marginTop="32dp"
+        style="@style/information_purchase_style"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/txtPurchaseConfirmMsg"
         android:text="@string/txt_purchase_pick_date" />
@@ -44,9 +46,75 @@
         android:layout_height="wrap_content"
         android:layout_marginStart="24dp"
         android:layout_marginTop="32dp"
+        style="@style/information_purchase_style"
         app:layout_constraintStart_toEndOf="@+id/txtPurchaseDatePickTile"
         app:layout_constraintTop_toBottomOf="@+id/txtPurchaseConfirmMsg"
         tools:text="@string/txt_purchase_pick_date_demo" />
 
+    <TextView
+        android:id="@+id/txtPickTile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        style="@style/information_purchase_style"
+        android:text="@string/txt_purchase_pick_method"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtPurchaseDatePickTile" />
+
+    <TextView
+        android:id="@+id/txtPick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        style="@style/information_purchase_style"
+        tools:text="@string/txt_purchase_pick_method_demo"
+        app:layout_constraintStart_toStartOf="@+id/txtPurchaseDatePick"
+        app:layout_constraintTop_toBottomOf="@+id/txtPurchaseDatePick" />
+
+    <TextView
+        android:id="@+id/txtPriceTile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="16dp"
+        style="@style/information_purchase_style"
+        android:text="@string/txt_purchase_price"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtPickTile" />
+
+    <TextView
+        android:id="@+id/txtPricePur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        style="@style/information_purchase_style"
+        tools:text="@string/txt_purchase_price_demo"
+        app:layout_constraintStart_toStartOf="@+id/txtPick"
+        app:layout_constraintTop_toBottomOf="@+id/txtPick" />
+
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnBackHomePur"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="64dp"
+        android:background="@drawable/btn_invitation_shape_round"
+        android:gravity="center"
+        android:text="@string/txt_btn_back_to_home"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        app:backgroundTint="@color/blue_ready"
+        app:icon="@drawable/icon_home"
+        app:iconGravity="textStart"
+        app:iconPadding="0dp"
+        app:iconSize="25dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtPricePur" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

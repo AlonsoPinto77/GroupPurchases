@@ -19,4 +19,5 @@
     <dimen name="article_price_group_desc_text_dimen">35sp</dimen>
     <dimen name="article_name_detail">25sp</dimen>
     <dimen name="group_state_dimen">20sp</dimen>
+    <dimen name="loading_state_dimen">16sp</dimen>
 </resources>

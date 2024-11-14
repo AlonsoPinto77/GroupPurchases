@@ -103,20 +103,20 @@
                 app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
                 app:layout_constraintTop_toBottomOf="@+id/txtArticlePriceDescTile" />
 
-            <android.widget.Button
-                android:id="@+id/btnIndividualPurchase"
-                style="@style/login_register_specialist_text"
-                android:layout_width="150dp"
-                android:layout_height="40dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/btn_login_register_shape"
-                android:fontFamily="@font/lato"
-                android:text="@string/txt_btn_individual_purchase"
-                android:textAllCaps="false"
-                android:textColor="@color/white"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
-                app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
+                    <android.widget.Button
+                        android:id="@+id/btnIndividualPurchase"
+                        style="@style/login_register_specialist_text"
+                        android:layout_width="150dp"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/btn_login_register_shape"
+                        android:fontFamily="@font/lato"
+                        android:text="@string/txt_btn_individual_purchase"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
+                        app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
 
             <TextView
                 android:id="@+id/txtDescriptionTitle"
