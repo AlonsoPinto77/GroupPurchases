@@ -63,6 +63,8 @@
         android:layout_height="40dp"
         android:layout_marginTop="8dp"
         android:background="@drawable/btn_intro_shape_round"
+        style="@style/buttons_ready_text"
+        android:fontFamily="@font/lato"
         android:text="@string/txt_im_ready"
         android:textAllCaps="false"
         android:textColor="@color/white"
