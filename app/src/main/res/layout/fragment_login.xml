@@ -37,7 +37,7 @@
         app:boxCornerRadiusBottomStart="30dp"
         app:boxCornerRadiusTopEnd="30dp"
         app:boxCornerRadiusTopStart="30dp"
-        app:boxStrokeColor="@color/blue_ready"
+        app:boxStrokeColor="@color/contrasting_gray"
         app:hintEnabled="false"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -50,6 +50,7 @@
             android:gravity="left|center_vertical"
             android:hint="@string/txt_hint_email"
             android:drawableStart="@drawable/icon_mail"
+            android:drawablePadding="8dp"
             android:imeOptions="actionNext"
             android:inputType="textEmailAddress"
             android:maxLength="50"
@@ -71,7 +72,7 @@
         app:boxCornerRadiusBottomStart="30dp"
         app:boxCornerRadiusTopEnd="30dp"
         app:boxCornerRadiusTopStart="30dp"
-        app:boxStrokeColor="@color/blue_ready"
+        app:boxStrokeColor="@color/contrasting_gray"
         app:hintEnabled="false"
         app:passwordToggleTint="@color/notable_gray"
         app:passwordToggleEnabled="true"
@@ -86,6 +87,7 @@
             android:gravity="left|center_vertical"
             android:hint="@string/txt_hint_pswd"
             android:drawableStart="@drawable/icon_key"
+            android:drawablePadding="8dp"
             android:drawableTint="@color/icons_gray"
             android:imeOptions="actionNext"
             android:inputType="textPassword"
@@ -156,6 +158,7 @@
         app:layout_constraintTop_toBottomOf="@+id/txtUserPassword" />
 
     <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout2"
         android:layout_width="300dp"
         android:layout_height="40dp"
         android:layout_marginTop="16dp"
@@ -172,4 +175,17 @@
             app:layout_constraintTop_toTopOf="parent" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <TextView
+        android:id="@+id/txtRegisterDesc"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginEnd="8dp"
+        android:text="@string/txt_register_desc"
+        style="@style/login_to_register"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/constraintLayout2" />
 </androidx.constraintlayout.widget.ConstraintLayout>

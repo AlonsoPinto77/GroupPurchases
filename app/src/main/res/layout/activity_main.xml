@@ -11,50 +11,7 @@
         android:name="androidx.navigation.fragment.NavHostFragment"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        app:defaultNavHost="true" />
-        <!-- app:navGraph="@navigation/intro_graph"/> -->
-
-    <!--- <fragment
-        android:id="@+id/fragmentListTherapies"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:name="com.switchcasetech.mentalmatch.ui.therapies.ListTherapies" /> -->
-
-    <!--- <fragment
-        android:id="@+id/fragmentConfigUser"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:name="com.switchcasetech.mentalmatch.ui.therapies.ConfigUser" />  -->
-
-    <!--- <fragment
-         android:id="@+id/fragmentIndividualTherapyDescription"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         android:name="com.switchcasetech.mentalmatch.ui.therapies.IndividualTherapyDescription" />  -->
-
-    <!--- <fragment
-         android:id="@+id/fragmentInfoTherapist"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         android:name="com.switchcasetech.mentalmatch.ui.therapies.InfoTherapist" /> -->
-
-
-    <!--- <fragment
-         android:id="@+id/fragmentSearchTherapist"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         android:name="com.switchcasetech.mentalmatch.ui.therapies.SearchTherapist" /> -->
-
-    <!--- <fragment
-         android:id="@+id/fragmentTestIntro"
-         android:layout_width="match_parent"
-         android:layout_height="match_parent"
-         android:name="com.switchcasetech.mentalmatch.ui.therapies.TestIntro" /> -->
-
-    <!--<fragment
-        android:id="@+id/fragmentTestIntro"
-        android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:name="com.switchcasetech.mentalmatch.ui.therapies.TestIntro" />-->
+        app:defaultNavHost="true"
+        app:navGraph="@navigation/intro_graph"/>
 
 </androidx.constraintlayout.widget.ConstraintLayout>

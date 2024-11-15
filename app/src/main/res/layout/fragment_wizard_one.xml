@@ -40,7 +40,7 @@
         android:layout_marginEnd="8dp"
         android:layout_marginBottom="8dp"
         android:scrollbars="vertical"
-        app:layout_constraintBottom_toTopOf="@+id/btnImReady"
+        app:layout_constraintBottom_toTopOf="@+id/btnWizContinue"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@+id/txtWizardOneTile">
@@ -58,7 +58,7 @@
     </ScrollView>
 
     <android.widget.Button
-        android:id="@+id/btnImReady"
+        android:id="@+id/btnWizContinue"
         android:layout_width="400dp"
         android:layout_height="40dp"
         android:layout_marginTop="8dp"

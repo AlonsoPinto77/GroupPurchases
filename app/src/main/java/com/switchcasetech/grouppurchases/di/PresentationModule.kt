@@ -1,0 +1,30 @@
+package com.switchcasetech.grouppurchases.di
+
+import com.switchcasetech.data.di.networkModule
+import com.switchcasetech.data.di.repositoryModule
+import com.switchcasetech.domain.di.interactionModule
+import com.switchcasetech.grouppurchases.ui.home.HomeViewModel
+import com.switchcasetech.grouppurchases.ui.introduction.WizardOneFragment
+import com.switchcasetech.grouppurchases.ui.introduction.WizardOneViewModel
+import com.switchcasetech.grouppurchases.ui.introduction.WizardTwoViewModel
+import com.switchcasetech.grouppurchases.ui.login.LoginViewModel
+import com.switchcasetech.grouppurchases.ui.register.SignUpViewModel
+import org.koin.androidx.viewmodel.dsl.viewModel
+import org.koin.dsl.module
+
+val coreModules = module{
+    includes(interactionModule)
+}
+
+val dataModules = module {
+    includes(networkModule, repositoryModule)
+}
+
+val presentationModule = module {
+    viewModel { HomeViewModel() }
+    viewModel { WizardOneViewModel() }
+    viewModel { WizardTwoViewModel() }
+    viewModel { LoginViewModel() }
+    viewModel { SignUpViewModel() }
+
+}

@@ -24,6 +24,12 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
     </style>
+    <style name="login_to_register">
+        <item name="android:textColor">@color/alternative_brown</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
     <style name="login_register_specialist_text_google">
         <item name="android:textColor">@color/black</item>
         <item name="android:textSize">@dimen/alternative_text_dimen</item>
