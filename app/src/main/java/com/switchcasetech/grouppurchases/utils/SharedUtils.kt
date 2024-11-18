@@ -2,6 +2,7 @@ package com.switchcasetech.grouppurchases.utils
 
 import android.content.Context
 import android.graphics.Bitmap
+import android.graphics.BitmapFactory
 import android.preference.PreferenceManager
 import android.util.*
 import com.switchcasetech.data.utils.LocalStorage
@@ -67,6 +68,12 @@ class SharedUtils(private val localStorage: LocalStorage? =null, private val con
     fun decodeSvgToString(svgImageData: String): String {
         val data = svgImageData.substring(svgImageData.indexOf(",") + 1)
         return Base64.decode(data.toByteArray(), Base64.DEFAULT).decodeToString()
+    }
+
+    fun decodeBase64toImage(base64String : String): Bitmap{
+        val imageBytes = Base64.decode(base64String, Base64.DEFAULT)
+        val decodedImage = BitmapFactory.decodeByteArray(imageBytes, 0, imageBytes.size)
+        return decodedImage
     }
 
     /*fun svgToVectorDrawable(byteArray: ByteArray) : Bitmap{

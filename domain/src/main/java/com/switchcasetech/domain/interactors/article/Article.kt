@@ -5,8 +5,8 @@ data class Article(
     val categoryId: String,
     val shortDesc: String,
     val longDesc: String,
-    val groupPrice: Float,
-    val individualPrice: Float,
+    val groupPrice: Double,
+    val individualPrice: Double,
     val mainImageUrl: String?,
     val imagesUrl: List<String>?,
 ) {

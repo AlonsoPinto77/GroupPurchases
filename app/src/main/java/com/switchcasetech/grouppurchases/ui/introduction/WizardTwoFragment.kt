@@ -4,15 +4,24 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
+import androidx.recyclerview.widget.LinearLayoutManager
+import com.switchcasetech.domain.common.Resource
+import com.switchcasetech.domain.interactors.user.User
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentWizardTwoBinding
+import com.switchcasetech.grouppurchases.ui.adapters.CategoryAdapter
+import com.switchcasetech.grouppurchases.ui.adapters.UserSearchAdapter
 import org.koin.android.ext.android.inject
 
 class WizardTwoFragment : Fragment() {
     private val wizardTwoViewModel: WizardTwoViewModel by inject()
     private lateinit var binding: FragmentWizardTwoBinding
+    private var userArray = ArrayList<User>()
+    private lateinit var userSearchAdapter : UserSearchAdapter
+    private var counter = 0
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -25,8 +34,48 @@ class WizardTwoFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+        binding.recyclerUserSearchResults.layoutManager = LinearLayoutManager(requireContext())
         binding.btnLetsGo.setOnClickListener {
             findNavController().navigate(R.id.action_pagesContainerFragment_to_homeFragment)
         }
+
+        binding.txtUserSearch.setStartIconOnClickListener{
+            var searchName = if(binding.txtUserSearchInputEditText.text.toString().isNotBlank())
+            binding.txtUserSearchInputEditText.text.toString().toLowerCase()
+                else ""
+            wizardTwoViewModel.getUsersbyName(searchName)
+        }
+        observeUsersState()
+    }
+
+    private fun observeUsersState(){
+        val lottie = binding.loadingUsersView.loadingGroupAnim
+        wizardTwoViewModel.getUsersViewState.observe(viewLifecycleOwner){state ->
+            when(state){
+                is Resource.Loading -> {
+                    binding.loadingUsersView.root.visibility= View.VISIBLE
+                    binding.loadingUsersView.textView.text = "Buscando Usuarios"
+                    lottie.setAnimation(R.raw.lottie_loading_categories)
+                    lottie.playAnimation()
+                }
+                is Resource.Success -> {
+                    lottie.pauseAnimation()
+                    binding.loadingUsersView.root.visibility= View.GONE
+                    val startIndex = userArray.size // Índice inicial de los nuevos elementos
+                    val itemCount = state.data!!.count()
+                    userArray.addAll(state.data!!)
+                    userSearchAdapter = UserSearchAdapter(userArray, requireContext())
+                    userSearchAdapter.notifyItemRangeChanged(startIndex, itemCount)
+                    binding.recyclerUserSearchResults.adapter = userSearchAdapter
+                }
+
+                is Resource.Error -> {
+                    lottie.pauseAnimation()
+                    binding.loadingUsersView.root.visibility= View.GONE
+                    Toast.makeText(requireContext(), "Error al cargar Usuarios", Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+
     }
 }

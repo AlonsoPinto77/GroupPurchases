@@ -14,7 +14,7 @@
         app:layout_constraintTop_toTopOf="parent">
 
         <androidx.cardview.widget.CardView
-            android:id="@+id/cardViewItemRight"
+            android:id="@+id/cardViewItemLeft"
             android:layout_width="175dp"
             android:layout_height="175dp"
             android:layout_marginStart="16dp"
@@ -26,11 +26,63 @@
             app:layout_constraintTop_toTopOf="parent">
 
             <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constLeft"
                 android:layout_width="match_parent"
                 android:layout_height="match_parent">
 
                 <RadioButton
                     android:id="@+id/rbtnItemLeft"
+                    android:layout_width="28dp"
+                    android:layout_height="24dp"
+                    android:layout_marginEnd="16dp"
+                    android:paddingStart="0dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <ImageView
+                    android:id="@+id/imgCategoryIconLeft"
+                    android:layout_width="120dp"
+                    android:layout_height="120dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/rbtnItemLeft"
+                    tools:srcCompat="@drawable/icon_shoe" />
+
+                <TextView
+                    android:id="@+id/txtCategoryLeft"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="8dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@+id/imgCategoryIconLeft"
+                    tools:text="@string/txt_interest_shoe" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardViewItemRight"
+            android:layout_width="175dp"
+            android:layout_height="175dp"
+            android:layout_marginEnd="16dp"
+            app:cardCornerRadius="24dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/constRight"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <RadioButton
+                    android:id="@+id/rbtnItemRight"
                     android:layout_width="28dp"
                     android:layout_height="24dp"
 
@@ -47,7 +99,7 @@
                     android:layout_marginEnd="16dp"
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@+id/rbtnItemLeft"
+                    app:layout_constraintTop_toBottomOf="@+id/rbtnItemRight"
                     tools:srcCompat="@drawable/icon_shoe" />
 
                 <TextView
@@ -60,57 +112,6 @@
                     app:layout_constraintEnd_toEndOf="parent"
                     app:layout_constraintStart_toStartOf="parent"
                     app:layout_constraintTop_toBottomOf="@+id/imgCategoryIconRight"
-                    tools:text="@string/txt_interest_shoe" />
-            </androidx.constraintlayout.widget.ConstraintLayout>
-
-
-        </androidx.cardview.widget.CardView>
-
-        <androidx.cardview.widget.CardView
-            android:id="@+id/cardViewItemLeft"
-            android:layout_width="175dp"
-            android:layout_height="175dp"
-            android:layout_marginEnd="16dp"
-            app:cardCornerRadius="24dp"
-            app:layout_constraintBottom_toBottomOf="parent"
-            app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintTop_toTopOf="parent">
-
-            <androidx.constraintlayout.widget.ConstraintLayout
-                android:layout_width="match_parent"
-                android:layout_height="match_parent">
-
-                <RadioButton
-                    android:id="@+id/rbtnItemRight"
-                    android:layout_width="28dp"
-                    android:layout_height="24dp"
-
-                    android:layout_marginEnd="16dp"
-                    android:paddingStart="0dp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintTop_toTopOf="parent" />
-
-                <ImageView
-                    android:id="@+id/imgCategoryIconLeft"
-                    android:layout_width="120dp"
-                    android:layout_height="120dp"
-                    android:layout_marginStart="16dp"
-                    android:layout_marginEnd="16dp"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@+id/rbtnItemRight"
-                    tools:srcCompat="@drawable/icon_shoe" />
-
-                <TextView
-                    android:id="@+id/txtCategoryLeft"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:layout_marginBottom="8dp"
-                    app:layout_constraintBottom_toBottomOf="parent"
-                    app:layout_constraintEnd_toEndOf="parent"
-                    app:layout_constraintStart_toStartOf="parent"
-                    app:layout_constraintTop_toBottomOf="@+id/imgCategoryIconLeft"
                     tools:text="@string/txt_interest_shoe" />
             </androidx.constraintlayout.widget.ConstraintLayout>
 

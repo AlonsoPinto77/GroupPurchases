@@ -20,7 +20,7 @@
             android:layout_marginTop="8dp"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
-            tools:src="@drawable/icon_user" />
+            android:src="@drawable/icon_user" />
 
         <TextView
             android:id="@+id/userSearchName"
@@ -43,6 +43,7 @@
             tools:text="@string/txt_user_id_tools" />
 
         <androidx.cardview.widget.CardView
+            android:id="@+id/cardUserState"
             android:layout_width="40dp"
             android:layout_height="40dp"
             android:layout_marginTop="16dp"
@@ -58,6 +59,7 @@
                 android:layout_height="match_parent">
 
                 <ImageView
+                    android:id="@+id/imgUserSearchStateIcon"
                     android:layout_width="30dp"
                     android:layout_height="30dp"
                     app:layout_constraintBottom_toBottomOf="parent"
