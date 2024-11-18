@@ -1,7 +1,7 @@
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
-    //id("com.google.gms.google-services")
+    id("com.google.gms.google-services")
 }
 
 apply(plugin ="kotlin-android")
@@ -82,12 +82,6 @@ dependencies {
     //di
     implementation("io.insert-koin:koin-android:3.4.2")
 
-    //firebase
-    implementation(platform("com.google.firebase:firebase-bom:32.3.1"))
-    implementation("com.google.firebase:firebase-auth:22.2.0")
-    implementation("com.google.android.gms:play-services-auth:20.7.0")
-    implementation("org.apache.xmlgraphics:batik-transcoder:1.17")
-
     //lotties
     implementation (libs.lottie)
     implementation(kotlin("script-runtime"))
@@ -97,4 +91,17 @@ dependencies {
 
     //glide
     implementation ("com.github.bumptech.glide:glide:4.16.0")
+
+    //Firebase
+    implementation(platform("com.google.firebase:firebase-bom:33.6.0"))
+    implementation("com.google.firebase:firebase-auth")
+    implementation("com.google.android.gms:play-services-auth:21.2.0")
+    implementation("org.apache.xmlgraphics:batik-transcoder:1.17")
+
+    val credentials = "1.2.2"
+    val identity = "1.1.0"
+
+    implementation("androidx.credentials:credentials:${credentials}")
+    implementation("androidx.credentials:credentials-play-services-auth:${credentials}")
+    implementation("com.google.android.libraries.identity.googleid:googleid:${identity}")
 }

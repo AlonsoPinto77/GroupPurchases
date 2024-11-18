@@ -17,3 +17,5 @@ local.properties
 .idea/misc.xml
 .idea/appInsightsSettings.xml
 .idea/runConfigurations.xml
+.idea/deploymentTargetSelector.xml
+.idea/kotlinc.xml
