@@ -9,6 +9,7 @@ import com.switchcasetech.grouppurchases.ui.introduction.WizardOneFragment
 import com.switchcasetech.grouppurchases.ui.introduction.WizardOneViewModel
 import com.switchcasetech.grouppurchases.ui.introduction.WizardTwoViewModel
 import com.switchcasetech.grouppurchases.ui.login.LoginViewModel
+import com.switchcasetech.grouppurchases.ui.purchases.ArticleDetailViewModel
 import com.switchcasetech.grouppurchases.ui.register.SignUpViewModel
 import org.koin.androidx.viewmodel.dsl.viewModel
 import org.koin.dsl.module
@@ -28,5 +29,6 @@ val presentationModule = module {
     viewModel { LoginViewModel() }
     viewModel { SignUpViewModel() }
     viewModel { HomeDefaultViewModel(get()) }
+    viewModel { ArticleDetailViewModel(get()) }
 
 }

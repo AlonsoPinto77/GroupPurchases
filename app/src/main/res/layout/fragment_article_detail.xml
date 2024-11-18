@@ -1,183 +1,205 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     xmlns:tools="http://schemas.android.com/tools">
 
-    <include
-        android:id="@+id/headerArticle"
-        layout="@layout/view_search_header"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-    <ScrollView
-        android:id="@+id/scrollView2"
-        android:layout_width="0dp"
-        android:layout_height="0dp"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toBottomOf="@id/headerArticle">
-
+    <LinearLayout
+        android:id="@+id/articleView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
         <androidx.constraintlayout.widget.ConstraintLayout
-            android:id="@+id/constraintCarousel"
             android:layout_width="match_parent"
             android:layout_height="match_parent">
-
-            <TextView
-                android:id="@+id/txtArticleName"
-                style="@style/article_name_top_detail"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="16dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent"
-                tools:text="@string/txt_article_zapatilla_demo" />
-
-            <com.google.android.material.carousel.MaskableFrameLayout
-                android:id="@+id/carousel_item_container"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:layout_marginTop="8dp"
+            <include
+                android:id="@+id/headerArticle"
+                layout="@layout/view_search_header"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/txtArticleName">
-
-                <ImageView
-                    android:id="@+id/list_item_image"
-                    android:layout_width="match_parent"
-                    android:layout_height="300dp"
-                    android:scaleType="centerCrop"
-                    android:transitionName="image"
-                    tools:src="@drawable/zapatillas" />
-
-            </com.google.android.material.carousel.MaskableFrameLayout>
-
-            <TextView
-                android:id="@+id/txtArticlePriceDesc"
-                style="@style/article_price_group_desc"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/carousel_item_container"
-                tools:text="@string/txt_article_zapatilla_price_group_desc" />
-
-            <TextView
-                android:id="@+id/txtArticlePriceDescTile"
-                style="@style/article_price_group_tile"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                app:layout_constraintBottom_toBottomOf="@+id/txtArticlePriceDesc"
-                app:layout_constraintStart_toEndOf="@+id/txtArticlePriceDesc"
-                app:layout_constraintTop_toTopOf="@+id/txtArticlePriceDesc"
-                tools:text="@string/txt_article_zapatilla_price_group_desc_condition" />
-
-            <TextView
-                android:id="@+id/txtArticlePriceIndDesc"
-                style="@style/article_price_individual_desc"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="8dp"
-                android:layout_marginTop="8dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/txtArticlePriceDesc"
-                tools:text="@string/txt_article_zapatilla_price_particular_desc" />
-
-            <android.widget.Button
-                android:id="@+id/btnGroupPurchase"
-                style="@style/login_register_specialist_text"
-                android:layout_width="150dp"
-                android:layout_height="40dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/btn_intro_shape_round"
-                android:fontFamily="@font/lato"
-                android:text="@string/txt_btn_group_purchase"
-                android:textAllCaps="false"
-                android:textColor="@color/white"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
-                app:layout_constraintTop_toBottomOf="@+id/txtArticlePriceDescTile" />
-
-            <android.widget.Button
-                android:id="@+id/btnIndividualPurchase"
-                style="@style/login_register_specialist_text"
-                android:layout_width="150dp"
-                android:layout_height="40dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/btn_login_register_shape"
-                android:fontFamily="@font/lato"
-                android:text="@string/txt_btn_individual_purchase"
-                android:textAllCaps="false"
-                android:textColor="@color/white"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
-                app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
-
-            <android.widget.Button
-                android:id="@+id/btnAddToCart"
-                style="@style/login_register_specialist_text"
-                android:layout_width="150dp"
-                android:layout_height="40dp"
-                android:layout_marginTop="16dp"
-                android:background="@drawable/btn_login_register_shape"
-                android:fontFamily="@font/lato"
-                android:text="@string/txt_btn_individual_purchase"
-                android:textAllCaps="false"
-                android:textColor="@color/white"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toEndOf="@+id/txtArticlePriceIndDesc"
-                app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
-
-            <TextView
-                android:id="@+id/txtDescriptionTitle"
-                style="@style/login_register_specialist_text_google"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="16dp"
-                android:layout_marginTop="16dp"
-                android:layout_marginEnd="16dp"
-                android:text="@string/txt_article_description_label"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/btnIndividualPurchase" />
-
-            <TextView
-                android:id="@+id/txtArticleDescLeftDescription"
-                style="@style/introduction_desc_style"
-                android:layout_width="match_parent"
-                android:layout_height="wrap_content"
-                android:layout_marginStart="16dp"
-                android:layout_marginEnd="16dp"
+                app:layout_constraintTop_toTopOf="parent" />
+            <ScrollView
+                android:id="@+id/scrollView2"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toBottomOf="@+id/txtDescriptionTitle"
-                tools:text="@string/textcomment_string" />
+                app:layout_constraintTop_toBottomOf="@id/headerArticle">
 
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/constraintCarousel"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <TextView
+                        android:id="@+id/txtArticleName"
+                        style="@style/article_name_top_detail"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="16dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        tools:text="@string/txt_article_zapatilla_demo" />
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/recycler_carousel_item_container"
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp"
+                        android:layout_marginTop="8dp"
+                        android:clipChildren="false"
+                        android:clipToPadding="false"
+                        app:layoutManager="com.google.android.material.carousel.CarouselLayoutManager"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/txtArticleName" />
+
+                    <TextView
+                        android:id="@+id/txtArticlePriceGroup"
+                        style="@style/article_price_group_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/recycler_carousel_item_container"
+                        tools:text="@string/txt_article_zapatilla_price_group_desc" />
+
+                    <TextView
+                        android:id="@+id/txtArticlePriceGroupDesc"
+                        style="@style/article_price_group_tile"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintBottom_toBottomOf="@+id/txtArticlePriceGroup"
+                        app:layout_constraintStart_toEndOf="@+id/txtArticlePriceGroup"
+                        app:layout_constraintTop_toTopOf="@+id/txtArticlePriceGroup"
+                        tools:text="@string/txt_article_zapatilla_price_group_desc_condition" />
+
+                    <TextView
+                        android:id="@+id/txtArticlePriceInd"
+                        style="@style/article_price_individual_desc"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginTop="8dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/txtArticlePriceGroup"
+                        tools:text="@string/txt_article_zapatilla_price_particular_desc" />
+
+                    <android.widget.Button
+                        android:id="@+id/btnGroupPurchase"
+                        style="@style/login_register_specialist_text"
+                        android:layout_width="150dp"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/btn_intro_shape_round"
+                        android:fontFamily="@font/lato"
+                        android:text="@string/txt_btn_group_purchase"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/txtArticlePriceInd"
+                        app:layout_constraintTop_toBottomOf="@+id/txtArticlePriceGroupDesc" />
+
+                    <android.widget.Button
+                        android:id="@+id/btnIndividualPurchase"
+                        style="@style/login_register_specialist_text"
+                        android:layout_width="150dp"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/btn_login_register_shape"
+                        android:fontFamily="@font/lato"
+                        android:text="@string/txt_btn_individual_purchase"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/txtArticlePriceInd"
+                        app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
+
+                    <android.widget.Button
+                        android:id="@+id/btnAddToCart"
+                        style="@style/login_register_specialist_text"
+                        android:layout_width="150dp"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="16dp"
+                        android:background="@drawable/btn_login_register_shape"
+                        android:fontFamily="@font/lato"
+                        android:text="@string/txt_btn_individual_purchase"
+                        android:textAllCaps="false"
+                        android:textColor="@color/white"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toEndOf="@+id/txtArticlePriceInd"
+                        app:layout_constraintTop_toBottomOf="@+id/btnGroupPurchase" />
+
+                    <TextView
+                        android:id="@+id/txtDescriptionTitle"
+                        style="@style/login_register_specialist_text_google"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:text="@string/txt_article_description_label"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/btnIndividualPurchase" />
+
+                    <TextView
+                        android:id="@+id/txtArticleDescription"
+                        style="@style/introduction_desc_style"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@+id/txtDescriptionTitle"
+                        tools:text="@string/textcomment_string" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </ScrollView>
+
+            <com.google.android.material.floatingactionbutton.FloatingActionButton
+                android:id="@+id/fabCart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end|bottom"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="24dp"
+                android:backgroundTint="@color/fab_lucky_red"
+                app:tint="@color/white"
+                android:contentDescription="@string/txt_fab_cart_desc"
+                android:src="@drawable/icon_shopping_cart"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <include
+                android:id="@+id/loadingArticleItemView"
+                layout="@layout/view_loading_screen"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
         </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
 
-    </ScrollView>
+    <FrameLayout
+        android:id="@+id/purchaseView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        style="?attr/bottomSheetStyle"
+        app:behavior_peekHeight="0dp"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
 
-    <com.google.android.material.floatingactionbutton.FloatingActionButton
-        android:id="@+id/fabCart"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_gravity="end|bottom"
-        android:layout_marginEnd="16dp"
-        android:layout_marginBottom="24dp"
-        android:backgroundTint="@color/fab_lucky_red"
-        app:tint="@color/white"
-        android:contentDescription="@string/txt_fab_cart_desc"
-        android:src="@drawable/icon_shopping_cart"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
+        <include layout="@layout/view_group_purchase"/>
+    </FrameLayout>
 
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

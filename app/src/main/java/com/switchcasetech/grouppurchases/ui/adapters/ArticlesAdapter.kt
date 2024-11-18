@@ -1,16 +1,19 @@
 package com.switchcasetech.grouppurchases.ui.adapters
 
 import android.content.Context
+import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import android.widget.Toast
+import androidx.navigation.NavController
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
 import com.bumptech.glide.request.RequestOptions
 import com.switchcasetech.domain.interactors.article.Article
+import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.RowArticleHomePageBinding
 
-class ArticlesAdapter(private val items: ArrayList<Article>, private val context: Context):
+class ArticlesAdapter(private val items: ArrayList<Article>, private val context: Context, private val navController: NavController):
 RecyclerView.Adapter<ArticlesAdapter.ArticleRowViewHolder>(){
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): ArticleRowViewHolder {
         val binding = RowArticleHomePageBinding.inflate(LayoutInflater.from(parent.context),
@@ -39,7 +42,9 @@ RecyclerView.Adapter<ArticlesAdapter.ArticleRowViewHolder>(){
             binding.txtArticlePriceGrLeft.text = "Precio Grupal:\t\tS/. ${items[posPair].groupPrice}"
             binding.txtArticlePricePrLeft.text = "Precio Individual:\t\tS/. ${items[posPair].individualPrice}"
             binding.constraintLayoutLeft.setOnClickListener {
-                Toast.makeText(context, "Coming soon", Toast.LENGTH_SHORT).show()
+                val bundle = Bundle()
+                bundle.putSerializable("articleId", items[posPair].articleId)
+                navController.navigate(R.id.action_homeFragment_to_articleDetailFragment, bundle)
             }
 
             if(!items[posNone].mainImageUrl.isNullOrEmpty()){
@@ -52,7 +57,9 @@ RecyclerView.Adapter<ArticlesAdapter.ArticleRowViewHolder>(){
             binding.txtArticlePriceGrRight.text = "Precio Grupal:\t\tS/. ${items[posNone].groupPrice}"
             binding.txtArticlePricePrRight.text = "Precio Individual:\t\tS/. ${items[posNone].individualPrice}"
             binding.constraintLayoutRight.setOnClickListener {
-                Toast.makeText(context, "Coming soon", Toast.LENGTH_SHORT).show()
+                val bundle = Bundle()
+                bundle.putSerializable("articleId", items[posNone].articleId)
+                navController.navigate(R.id.action_homeFragment_to_articleDetailFragment, bundle)
             }
 
 

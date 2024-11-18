@@ -6,6 +6,7 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.switchcasetech.domain.common.Resource
 import com.switchcasetech.domain.interactors.article.Article
@@ -52,7 +53,7 @@ class HomeDefaultFragment: Fragment() {
                     val startIndex = articlesArray.size // Índice inicial de los nuevos elementos
                     val itemCount = state.data!!.count()
                     articlesArray.addAll(state.data!!)
-                    articleAdapter = ArticlesAdapter(articlesArray, requireContext())
+                    articleAdapter = ArticlesAdapter(articlesArray, requireContext(), findNavController())
                     articleAdapter.notifyItemRangeChanged(startIndex, itemCount)
                     binding.recyclerArticlesDefault.adapter = articleAdapter
                 }

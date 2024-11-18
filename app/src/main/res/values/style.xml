@@ -82,6 +82,7 @@
 
     <style name="article_price_group_desc">
         <item name="android:textColor">@color/offer_red</item>
+        <item name="fontFamily">@font/lato</item>
         <item name="android:textSize">@dimen/article_price_group_desc_text_dimen</item>
         <item name="android:textStyle">bold</item>
     </style>

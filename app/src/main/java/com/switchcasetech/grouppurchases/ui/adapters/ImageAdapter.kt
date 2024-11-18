@@ -36,7 +36,7 @@ class ImageAdapter(context: Context, var arrayList: ArrayList<String>) :
     }
 
     class ViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
-        var imageView: ImageView = itemView.findViewById<ImageView>(R.id.list_item_image)
+        var imageView: ImageView = itemView.findViewById<ImageView>(R.id.carouselImageView)
     }
 
     /*fun setOnItemClickListener(onItemClickListener: OnItemClickListener?) {

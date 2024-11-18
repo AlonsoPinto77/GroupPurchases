@@ -48,6 +48,7 @@ class WizardOneFragment: Fragment() {
                     binding.loadingCategoriesView.root.visibility= View.VISIBLE
                     lottie.setAnimation(R.raw.lottie_loading_categories)
                     lottie.playAnimation()
+                    binding.loadingCategoriesView.textView.text = "Cargando Categorias"
                 }
                 is Resource.Success -> {
                     lottie.pauseAnimation()
