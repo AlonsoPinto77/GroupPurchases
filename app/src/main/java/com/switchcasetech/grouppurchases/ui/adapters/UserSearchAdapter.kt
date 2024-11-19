@@ -1,7 +1,9 @@
 package com.switchcasetech.grouppurchases.ui.adapters
 
 import android.content.Context
+import android.os.Handler
 import android.view.LayoutInflater
+import android.view.View
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.bumptech.glide.Glide
@@ -9,7 +11,7 @@ import com.switchcasetech.domain.interactors.user.User
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.RowResultUsersSearchBinding
 
-class UserSearchAdapter(private val items: ArrayList<User>, private val context : Context):
+class UserSearchAdapter(private val items: ArrayList<User>, private val context : Context, private val userType : String = "S", private val isAutoMatch : Boolean = false):
     RecyclerView.Adapter<UserSearchAdapter.UserRowViewHolder>(){
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): UserRowViewHolder {
@@ -25,6 +27,20 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
     override fun onBindViewHolder(holder: UserRowViewHolder, position: Int) {
         with(holder){
             with(items[position]){
+                when(userType){
+                    "G" -> {
+                        if(isAutoMatch){
+                            Handler().postDelayed({
+                                binding.txtPrInvConfirm.visibility = View.VISIBLE
+                            },3000)
+                            binding.cardUserState.visibility = View.GONE
+                        }
+                        binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_send)
+                        binding.cardUserState.background.setTint(context.resources.getColor(R.color.blue_ready))
+                        binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))
+                    }
+                    else -> binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_add_user)
+                }
                 if(!imageUrl.isNullOrEmpty()){
                     Glide.with(holder.itemView.context)
                         .load(imageUrl)
@@ -32,9 +48,26 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
                 }
                 binding.userSearchName.text = name
                 binding.userSearchId.text = "#$userId"
-                binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_add_user)
                 binding.cardUserState.setOnClickListener {
-                    binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_waiting_for_response)
+                    when(userType){
+                        "G" -> {
+                            binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_waiting_for_response)
+                            if(!isAutoMatch){
+                                binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))
+                                Handler().postDelayed({
+                                    binding.txtPrInvConfirm.visibility = View.VISIBLE
+                                    binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_invitation_accepted)
+                                    binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))
+                                    binding.imgUserSearchStateIcon.isEnabled = false
+                                },2000)
+                            }
+                            binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_waiting_for_response)
+                            binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))
+                        }
+                        else -> {
+                            binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_waiting_for_response)
+                        }
+                    }
                 }
             }
         }

@@ -103,10 +103,32 @@
     <string name="txt_purchase_price_demo">S/. 199.90</string>
     <string name="txt_purchase_price">Precio:\t</string>
     <string name="txt_btn_back_to_home">Seguir Comprando!!!</string>
-    <string name="txt_loading_group">Alistando Compra</string>
+    <string name="txt_loading_group">Cargando Compra...</string>
     <string name="txt_tab_home">Inicio</string>
     <string name="txt_tab_food">Alimentos</string>
     <string name="txt_tab_clothes">Ropa</string>
     <string name="txt_tab_house">Hogar</string>
     <string name="txt_tab_pets">Mascotas</string>
+    <string name="txt_automatch_title">Automatch de Compradores</string>
+    <string name="txt_automatch_desc">Aqui buscaremos compradores cercanos interesados en el artículo.\nEstás a solo 1 paso de <b>Ahorrar en grande!!!</b></string>
+    <string name="txt_automatch_state_searching">Buscando compradores cercanos…</string>
+    <string name="txt_automatch_state_confirm_waiting">Esperando confirmación de todos los compradores…</string>
+    <string name="txt_automatch_state_confirm_user">Esperando tu confirmación de compra…</string>
+    <string name="txt_automatch_state_ready">Todo Listo!!! Procediendo con la compra grupal</string>
+    <string name="txt_confirm_purchase">Para ingresar al grupo de compra,\npor favor confirma tu compra</string>
+    <string name="txt_confirm_purchase_indv">¿Deseas Confirmar tu compra?\n<b>Recuerda que puedes obtener un mejor precio en grupo.</b>\nPrueba el AUTOMATCH pulsando el botón de \n<u><b>Compra Grupal</b></u>\ny únete a otros compradores para <b>AHORRAR EN GRANDE!!!\nSi deseas continuar selecciona un método de pago</b></string>
+    <string name="txt_btn_confirm_purchase_automatch">Si, confirmar mi compra</string>
+    <string name="txt_btn_reject_purchase_automatch">No, quiero volver</string>
+    <string name="txt_successfull_purchase"><b>LA COMPRA SE REALIZÓ CON ÉXITO!!!</b></string>
+    <string name="txt_successfull_purchase_desc">Tu artículo esta siendo preparado por el vendedor, \nte notificaremos cuando esté listo para recoger, \nse haya enviado a tu domicilio, o se haya entregado.</string>
+    <string name="txt_purchase_article_state">El artículo esta siendo preparado por el vendedor</string>
+    <string name="txt_btn_go_home">Seguir Comprando</string>
+    <string name="txt_payment_method_automatch">Para ingresar al grupo de compra,\npor favor selecciona tu forma de pago</string>
+    <string name="txt_payment_method">Selecciona tu forma de pago</string>
+    <string name="txt_credit_card_one_title">Tarjeta 1 [Débito]</string>
+    <string name="txt_add_credit_card">Agregar Tarjeta</string>
+    <string name="txt_credit_card_one_contains">****\t\t\t****\t\t\t****\t\t\t1234</string>
+    <string name="txt_btn_reject_purchase_group">Cancelar</string>
+
+
 </resources>

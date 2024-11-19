@@ -18,6 +18,11 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
     </style>
+    <style name="custom_dialog_desc">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+    </style>
     <style name="group_state_style">
         <item name="android:textColor">@color/g_black</item>
         <item name="android:textSize">@dimen/group_state_dimen</item>
@@ -39,6 +44,13 @@
     <style name="login_register_specialist_text">
         <item name="android:textColor">@color/white</item>
         <item name="android:textSize">@dimen/alternative_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="automatch_dialog_buttons_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/search_and_filter_btn_text_dimen</item>
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">bold</item>
     </style>
@@ -138,5 +150,23 @@
         <item name="android:textSize">@dimen/loading_state_dimen</item>
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/popup_background</item>
+    </style>
+
+    <style name="credit_card_info">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="credit_card_content">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
     </style>
 </resources>

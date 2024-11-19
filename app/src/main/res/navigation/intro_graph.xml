@@ -53,5 +53,31 @@
     <fragment
         android:id="@+id/articleDetailFragment"
         android:name="com.switchcasetech.grouppurchases.ui.purchases.ArticleDetailFragment"
-        android:label="ArticleDetailFragment" />
+        android:label="ArticleDetailFragment" >
+        <action
+            android:id="@+id/action_articleDetailFragment_to_autoMatchFragment"
+            app:destination="@id/autoMatchFragment" />
+        <action
+            android:id="@+id/action_articleDetailFragment_to_successPurchaseFragment"
+            app:destination="@id/successPurchaseFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/autoMatchFragment"
+        android:name="com.switchcasetech.grouppurchases.ui.purchases.AutoMatchFragment"
+        android:label="AutoMatchFragment" >
+        <action
+            android:id="@+id/action_autoMatchFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+        <action
+            android:id="@+id/action_autoMatchFragment_to_successPurchaseFragment"
+            app:destination="@id/successPurchaseFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/successPurchaseFragment"
+        android:name="com.switchcasetech.grouppurchases.ui.purchases.SuccessPurchaseFragment"
+        android:label="SuccessPurchaseFragment" >
+        <action
+            android:id="@+id/action_successPurchaseFragment_to_homeFragment"
+            app:destination="@id/homeFragment" />
+    </fragment>
 </navigation>
