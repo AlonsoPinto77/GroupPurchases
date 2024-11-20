@@ -11,12 +11,15 @@ import com.bumptech.glide.Glide
 import com.switchcasetech.domain.common.Resource
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentSuccessPurchaseBinding
+import com.switchcasetech.grouppurchases.utils.SharedUtils
 import org.koin.android.ext.android.inject
 
 class SuccessPurchaseFragment : Fragment() {
     private val articleDetailViewModel : ArticleDetailViewModel by inject()
     private lateinit var binding : FragmentSuccessPurchaseBinding
     private var finalPrice = 0.0
+    private val sharedUtils : SharedUtils by inject()
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -30,6 +33,7 @@ class SuccessPurchaseFragment : Fragment() {
         super.onViewCreated(view, savedInstanceState)
         val bundle = arguments
         var articleId = 1
+        sharedUtils.setUserCount(requireContext(), 0)
         if(bundle != null){
             articleId = bundle.getSerializable("articleId") as Int
             finalPrice = bundle.getSerializable("finalPrice") as Double

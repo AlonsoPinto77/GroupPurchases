@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
-    <solid android:color="@color/notable_gray"/>
+    <solid android:color="@color/loading_tranparency_gray"/>
     <size android:width="185dp"
         android:height="45dp"/>
     <corners

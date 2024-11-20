@@ -18,13 +18,21 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
     </style>
+
+    <style name="group_purchase_desc_style">
+        <item name="android:textColor">@color/soft_white</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
     <style name="custom_dialog_desc">
         <item name="android:textColor">@color/g_black</item>
         <item name="android:textSize">@dimen/intro_row_title_dimen</item>
         <item name="fontFamily">@font/lato</item>
     </style>
     <style name="group_state_style">
-        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textColor">@color/soft_white</item>
         <item name="android:textSize">@dimen/group_state_dimen</item>
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>

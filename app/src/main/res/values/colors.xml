@@ -13,8 +13,10 @@
     <color name="header_search_green">#AA007B07</color>
     <color name="fab_lucky_red">#E46767</color>
     <color name="matching_yellow">#CD8200</color>
-    <color name="loading_tranparency_gray">#BE777777</color>
+    <color name="loading_tranparency_gray">#F8777777</color>
     <color name="loading_tranparency_gray_less">#CAC8C8</color>
     <color name="alternative_brown">#401C04</color>
     <color name="button_contrasting_gray">#777777</color>
+    <color name="soft_black">#272020</color>
+    <color name="soft_white">#EDEAD9</color>
 </resources>

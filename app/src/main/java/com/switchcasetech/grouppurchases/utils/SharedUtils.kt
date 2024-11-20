@@ -65,6 +65,18 @@ class SharedUtils(private val localStorage: LocalStorage? =null, private val con
         return preferences.getString(UUID, null)
     }
 
+    fun setUserCount(context: Context, count : Int){
+        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
+        val editor = preferences.edit()
+        editor.putInt(USER_COUNT, count)
+        editor.apply()
+    }
+
+    fun getUserCount(context: Context): Int {
+        val preferences = PreferenceManager.getDefaultSharedPreferences(context)
+        return preferences.getInt(USER_COUNT, 0)
+    }
+
     fun decodeSvgToString(svgImageData: String): String {
         val data = svgImageData.substring(svgImageData.indexOf(",") + 1)
         return Base64.decode(data.toByteArray(), Base64.DEFAULT).decodeToString()

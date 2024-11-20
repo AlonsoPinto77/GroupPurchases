@@ -25,7 +25,7 @@
         android:layout_marginTop="16dp"
         android:layout_marginEnd="8dp"
         android:gravity="center"
-        style="@style/introduction_desc_style"
+        style="@style/group_purchase_desc_style"
         android:text="@string/txt_group_purchase_description"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -95,10 +95,11 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginBottom="16dp"
+        android:text="@string/txt_group_state_advice_automatch"
+        android:gravity="center"
         app:layout_constraintBottom_toTopOf="@+id/btnAutoMatch"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        tools:text="@string/txt_group_state_searching" />
+        app:layout_constraintStart_toStartOf="parent" />
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/btnSendInv"
@@ -116,6 +117,7 @@
         app:backgroundTint="@color/blue_ready"
         app:icon="@drawable/icon_confirm_purchase"
         app:iconGravity="textStart"
+        android:visibility="gone"
         app:iconPadding="0dp"
         app:iconSize="25dp"
         app:layout_constraintBottom_toBottomOf="parent"
@@ -125,7 +127,6 @@
         android:id="@+id/btnAutoMatch"
         android:layout_width="175dp"
         android:layout_height="50dp"
-        android:layout_marginStart="16dp"
         android:layout_marginBottom="16dp"
         android:background="@drawable/btn_invitation_shape_round"
         android:gravity="center"
@@ -140,10 +141,11 @@
         app:iconPadding="0dp"
         app:iconSize="25dp"
         app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent" />
 
     <include
-        android:id="@+id/loadingView"
+        android:id="@+id/groupLoadingView"
         layout="@layout/view_loading_screen"
         android:visibility="gone"/>
 

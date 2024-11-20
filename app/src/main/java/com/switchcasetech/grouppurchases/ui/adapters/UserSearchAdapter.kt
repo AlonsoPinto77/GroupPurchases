@@ -10,8 +10,10 @@ import com.bumptech.glide.Glide
 import com.switchcasetech.domain.interactors.user.User
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.RowResultUsersSearchBinding
+import com.switchcasetech.grouppurchases.utils.SharedUtils
 
-class UserSearchAdapter(private val items: ArrayList<User>, private val context : Context, private val userType : String = "S", private val isAutoMatch : Boolean = false):
+class UserSearchAdapter(private val items: ArrayList<User>, private val context : Context, private val userType : String = "S",
+                        private val isAutoMatch : Boolean = false, private val sharedUtils : SharedUtils? = null):
     RecyclerView.Adapter<UserSearchAdapter.UserRowViewHolder>(){
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): UserRowViewHolder {
@@ -34,6 +36,10 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
                                 binding.txtPrInvConfirm.visibility = View.VISIBLE
                             },3000)
                             binding.cardUserState.visibility = View.GONE
+                        } else{
+                            binding.userSearchId.setTextColor(context.getColor(R.color.soft_white))
+                            binding.userSearchName.setTextColor(context.getColor(R.color.soft_white))
+                            binding.txtPrInvConfirm.setTextColor(context.getColor(R.color.soft_white))
                         }
                         binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_send)
                         binding.cardUserState.background.setTint(context.resources.getColor(R.color.blue_ready))
@@ -59,7 +65,13 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
                                     binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_invitation_accepted)
                                     binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))
                                     binding.imgUserSearchStateIcon.isEnabled = false
-                                },2000)
+                                },5000)
+                            }
+                            if(sharedUtils != null && binding.cardUserState.isEnabled){
+                                var count = sharedUtils.getUserCount(context)
+                                count++
+                                sharedUtils.setUserCount(context, count)
+                                binding.cardUserState.isEnabled = false
                             }
                             binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_waiting_for_response)
                             binding.imgUserSearchStateIcon.drawable.setTint(context.resources.getColor(R.color.white))

@@ -89,6 +89,7 @@
     <string name="txt_offer_accepted">Aceptó la oferta!!!</string>
     <string name="txt_group_state_searching">Buscando...</string>
     <string name="txt_group_state_waiting">Esperando confirmación de todos...</string>
+    <string name="txt_group_state_advice_automatch">¿Tarda demasiado? Prueba el <b><u>AUTOMATCH</u></b>\ny únete a más compradores interesados en el mismo artículo</string>
     <string name="txt_group_state_waiting_user_confirm">Esperando tu confirmación, confirma tu compra ahora.</string>
     <string name="txt_group_state_ready">Grupo listo!!! Se procederá con la compra grupal</string>
     <string name="txt_purchase_success">Compra exitosa!!!\nLa compra grupal se efectuó con exito!!!</string>

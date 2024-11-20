@@ -258,8 +258,8 @@ data class ArticlesMock(
         categoryId = "Alimentos",
         shortDesc = "Pack Aceite Vegetal PRIMOR Premium 900ml Botella 2un",
         longDesc = "Aceite Vegetal 900ml",
-        groupPrice = 21.00,
-        individualPrice = 18.00,
+        groupPrice = 18.00,
+        individualPrice = 21.00,
         mainImageUrl = urlListItem7[0],
         imagesUrl = urlListItem7.toList()
     ),

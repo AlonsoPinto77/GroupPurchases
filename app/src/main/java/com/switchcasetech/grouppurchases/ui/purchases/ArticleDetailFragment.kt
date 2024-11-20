@@ -30,11 +30,13 @@ import com.switchcasetech.grouppurchases.databinding.FragmentArticleDetailBindin
 import com.switchcasetech.grouppurchases.databinding.FragmentIntroductionBinding
 import com.switchcasetech.grouppurchases.ui.adapters.ImagesCarouselAdapter
 import com.switchcasetech.grouppurchases.ui.adapters.UserSearchAdapter
+import com.switchcasetech.grouppurchases.utils.SharedUtils
 import org.koin.android.ext.android.inject
 
 class ArticleDetailFragment: Fragment() {
     private val articleDetailViewModel : ArticleDetailViewModel by inject()
     private val userSearchViewModel : AutoMatchViewModel by  inject()
+    private val sharedUtils : SharedUtils by inject()
     private lateinit var binding : FragmentArticleDetailBinding
     private var imagesUrl = ArrayList<String>()
     private var articleId = 1
@@ -44,6 +46,7 @@ class ArticleDetailFragment: Fragment() {
     private lateinit var bottomSheetBehavior: BottomSheetBehavior<View>
     private var usersArray = ArrayList<User>()
     private lateinit var usersAdapter: UserSearchAdapter
+    private var countHandler : Handler? = null
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -57,6 +60,7 @@ class ArticleDetailFragment: Fragment() {
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         val bundle = arguments
+        countHandler = Handler()
         if(bundle != null)
             articleId = bundle.getSerializable("articleId") as Int
         articleDetailViewModel.getArticleById(articleId)
@@ -90,7 +94,7 @@ class ArticleDetailFragment: Fragment() {
             showCustomDialogPaymentIndv(bundle)
         }
         observeArticle()
-        observeUsersState()
+        observeUsersState(bundle!!)
     }
 
     private fun setBottomSheetBehaviorExpanded(state: Boolean){
@@ -101,6 +105,7 @@ class ArticleDetailFragment: Fragment() {
         else
             bottomSheetBehavior.state = BottomSheetBehavior.STATE_HIDDEN
     }
+
 
     fun showCustomDialog(bundle : Bundle){
         val view = layoutInflater.inflate(R.layout.view_confirm_purchase, null)
@@ -193,19 +198,40 @@ class ArticleDetailFragment: Fragment() {
         binding.recyclerCarouselItemContainer.adapter = ImagesCarouselAdapter(imagesUrl, requireContext())
     }
 
-    fun observeUsersState(){
+    fun observeUsersState(bundle: Bundle){
         userSearchViewModel.getUsersViewState.observe(viewLifecycleOwner){ state->
             when(state){
                 is Resource.Loading -> {
 
                 }
                 is Resource.Success -> {
+                    var switchHandlerFlag = false
                     usersArray.addAll(state.data!!)
-                    usersAdapter = UserSearchAdapter(usersArray, requireContext(), "G")
+                    usersAdapter = UserSearchAdapter(usersArray, requireContext(), "G", sharedUtils = sharedUtils)
                     binding.groupPurLayout.recyclerUserSearchInv.adapter = usersAdapter
+                    var updateUserCount = object :  Runnable{
+                        override fun run() {
+                            var userCount = sharedUtils.getUserCount(requireContext())
+                            if(userCount >= 5 && !switchHandlerFlag){
+                                switchHandlerFlag = true
+                                binding.loadingArticleItemView.textView.text = getString(R.string.txt_loading_group)
+                                binding.groupPurLayout.groupLoadingView.loadingGroupAnim.setAnimation(R.raw.lottie_loading_categories)
+                                binding.groupPurLayout.groupLoadingView.root.visibility = View.VISIBLE
+                                Handler().postDelayed({
+                                    bundle.putSerializable("articleId", articleId)
+                                    bundle.putSerializable("finalPrice", finalIdvPrice)
+                                    findNavController().navigate(R.id.action_articleDetailFragment_to_successPurchaseFragment, bundle)
+
+                                },4000)
+                            }
+                            countHandler!!.postDelayed(this, 1000)
+                        }
+                    }
+                    countHandler!!.post(updateUserCount)
+
                 }
                 is Resource.Error -> {
-
+                    Toast.makeText(requireContext(), "Error al cargar Usuarios", Toast.LENGTH_SHORT).show()
                 }
             }
         }
