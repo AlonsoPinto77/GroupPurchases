@@ -2,9 +2,11 @@ package com.switchcasetech.grouppurchases.ui.login
 
 import android.content.Intent
 import android.os.Bundle
+import android.util.Log
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
 import com.google.android.gms.auth.api.identity.BeginSignInRequest
@@ -52,9 +54,44 @@ class LoginFragment : Fragment() {
         )
 
 
-        //todo Implementar Funcion de Login
+
         binding.btnLogin.setOnClickListener {
-            findNavController().navigate((R.id.action_loginFragment_to_pagesContainerFragment))
+            val email = binding.txtUserEmailInputEditText.text.toString()
+            val password = binding.txtUserPasswordInputEditText.text.toString()
+            if( email.isNotEmpty() && password.isNotEmpty()){
+                binding.btnLogin.isEnabled = false
+
+                Firebase.auth.signInWithEmailAndPassword(email, password)
+                    .addOnCompleteListener(requireActivity()) { task ->
+                        if (task.isSuccessful) {
+                            Log.e("btnLogin","AddComplete")
+                            binding.btnLogin.isEnabled = true
+
+                            Toast.makeText(
+                                requireContext(),
+                                "¡Bienvenido!",
+                                Toast.LENGTH_SHORT).show()
+
+                            findNavController()
+                                .navigate(R.id.action_loginFragment_to_pagesContainerFragment)
+
+                        }else{
+                            Log.e("btnLogin","addOnFailureListener")
+                            binding.btnLogin.isEnabled = true
+                            Toast.makeText(
+                                requireContext(),
+                                "Email y/o contraseña no valida",
+                                Toast.LENGTH_SHORT).show()
+                        }
+                }
+
+            }else{
+                Toast.makeText(
+                    requireContext(),
+                    "Ingrese un email y/o contraseña",
+                    Toast.LENGTH_SHORT).show()
+            }
+
         }
         binding.txtRegisterDesc.setOnClickListener {
             findNavController().navigate(R.id.action_loginFragment_to_signUpFragment)
