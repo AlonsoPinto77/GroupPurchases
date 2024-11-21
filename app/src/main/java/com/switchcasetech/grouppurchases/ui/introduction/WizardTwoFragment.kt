@@ -4,6 +4,7 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import android.view.inputmethod.EditorInfo
 import android.widget.Toast
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
@@ -19,7 +20,6 @@ import org.koin.android.ext.android.inject
 class WizardTwoFragment : Fragment() {
     private val wizardTwoViewModel: WizardTwoViewModel by inject()
     private lateinit var binding: FragmentWizardTwoBinding
-    private var userArray = ArrayList<User>()
     private lateinit var userSearchAdapter : UserSearchAdapter
     private var counter = 0
 
@@ -45,7 +45,34 @@ class WizardTwoFragment : Fragment() {
                 else ""
             wizardTwoViewModel.getUsersbyName(searchName)
         }
+
+        binding.txtUserSearchInputEditText.setOnEditorActionListener { v, actionId, event ->
+            if(!isAdded) false
+
+            if (actionId == EditorInfo.IME_ACTION_SEARCH) {
+                var searchName = if(binding.txtUserSearchInputEditText.text.toString().isNotBlank())
+                    binding.txtUserSearchInputEditText.text.toString().toLowerCase()
+                else ""
+                wizardTwoViewModel.getUsersbyName(searchName)
+
+                true
+            } else {
+                false
+            }
+        }
+
         observeUsersState()
+        initComponent()
+    }
+
+    private fun initComponent() {
+        userSearchAdapter = UserSearchAdapter(
+            wizardTwoViewModel.userArray,
+            requireContext()
+        )
+
+        binding.recyclerUserSearchResults.adapter = userSearchAdapter
+
     }
 
     private fun observeUsersState(){
@@ -61,12 +88,11 @@ class WizardTwoFragment : Fragment() {
                 is Resource.Success -> {
                     lottie.pauseAnimation()
                     binding.loadingUsersView.root.visibility= View.GONE
-                    val startIndex = userArray.size // Índice inicial de los nuevos elementos
-                    val itemCount = state.data!!.count()
-                    userArray.addAll(state.data!!)
-                    userSearchAdapter = UserSearchAdapter(userArray, requireContext())
-                    userSearchAdapter.notifyItemRangeChanged(startIndex, itemCount)
-                    binding.recyclerUserSearchResults.adapter = userSearchAdapter
+
+                    wizardTwoViewModel.userArray.clear()
+                    wizardTwoViewModel.userArray.addAll(state.data!!)
+                    userSearchAdapter.notifyDataSetChanged()
+
                 }
 
                 is Resource.Error -> {

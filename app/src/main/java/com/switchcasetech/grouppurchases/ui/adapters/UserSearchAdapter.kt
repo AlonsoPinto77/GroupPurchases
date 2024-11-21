@@ -12,7 +12,7 @@ import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.RowResultUsersSearchBinding
 import com.switchcasetech.grouppurchases.utils.SharedUtils
 
-class UserSearchAdapter(private val items: ArrayList<User>, private val context : Context, private val userType : String = "S",
+class UserSearchAdapter(private var items: ArrayList<User>, private val context : Context, private val userType : String = "S",
                         private val isAutoMatch : Boolean = false, private val sharedUtils : SharedUtils? = null):
     RecyclerView.Adapter<UserSearchAdapter.UserRowViewHolder>(){
 
