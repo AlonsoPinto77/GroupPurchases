@@ -37,4 +37,18 @@ data class CategoryMock(
     fun getCategories() : List<Category>{
         return arrayOf(category1, category2, category3, category4, category5, category0).toList()
     }
+
+    fun getGategoryById(category : String) : Category{
+        var categoryTmp = category0
+        var categoriesList = arrayOf(
+            category1, category2, category3, category4, category5
+        )
+        for(categoryItem in categoriesList){
+            if(categoryItem.categoryId == category){
+                categoryTmp = categoryItem
+                break
+            }
+        }
+        return categoryTmp
+    }
 }

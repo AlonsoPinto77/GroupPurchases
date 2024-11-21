@@ -5,6 +5,7 @@ data class User (
     val name: String,
     val mail: String,
     val genre: String?,
-    val imageUrl: String?
+    val imageUrl: String?,
+    val rate: Int = 0
 ) {
 }

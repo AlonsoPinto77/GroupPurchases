@@ -13,7 +13,7 @@
         android:layout_marginTop="16dp"
         android:layout_marginBottom="16dp"
         tools:src="@drawable/ic_left_arrow"
-        android:tint="@color/g_black"
+        app:tint="@color/white"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
@@ -23,7 +23,9 @@
         style="LoginTextInputLayoutStyle"
         android:layout_width="350dp"
         android:layout_height="35dp"
+        android:layout_marginStart="8dp"
         android:layout_marginTop="16dp"
+        android:layout_marginEnd="8dp"
         android:layout_marginBottom="16dp"
         app:boxBackgroundColor="@color/white"
         app:boxCornerRadiusBottomEnd="30dp"

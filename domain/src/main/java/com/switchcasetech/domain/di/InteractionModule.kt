@@ -10,6 +10,8 @@ import com.switchcasetech.domain.interactors.article.GetArticlesDefault
 import com.switchcasetech.domain.interactors.article.GetArticlesDefaultImpl
 import com.switchcasetech.domain.interactors.categories.GetCategories
 import com.switchcasetech.domain.interactors.categories.GetCategoriesImpl
+import com.switchcasetech.domain.interactors.categories.GetCategory
+import com.switchcasetech.domain.interactors.categories.GetCategoryImpl
 import com.switchcasetech.domain.interactors.user.GetUserByEmail
 import com.switchcasetech.domain.interactors.user.GetUserByEmailImpl
 import com.switchcasetech.domain.interactors.user.GetUserById
@@ -24,6 +26,7 @@ val interactionModule = module {
     factory<GetArticleById> { GetArticleByIdImpl(get()) }
     factory<GetArticleByCategory> { GetArticleByCategoryImpl(get()) }
     factory<GetCategories> { GetCategoriesImpl(get()) }
+    factory<GetCategory> {GetCategoryImpl(get())}
     factory<GetUserById> { GetUserByIdImpl(get()) }
     factory<GetUserByEmail> {GetUserByEmailImpl(get()) }
     factory<GetUserByName> {GetUserByNameImpl(get())}

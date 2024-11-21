@@ -19,4 +19,7 @@
     <color name="button_contrasting_gray">#777777</color>
     <color name="soft_black">#272020</color>
     <color name="soft_white">#EDEAD9</color>
+    <color name="rate_yellow">#F6B200</color>
+    <color name="rate_gray">#4E4D4D</color>
+    <color name="row_user_gray">#EBC1D1D4</color>
 </resources>

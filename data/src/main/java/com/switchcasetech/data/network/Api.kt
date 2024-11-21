@@ -4,6 +4,7 @@ import com.switchcasetech.data.repositories.article.ArticleEntity
 import com.switchcasetech.data.repositories.categories.CategoriesEntity
 import com.switchcasetech.data.repositories.user.UserEntity
 import com.switchcasetech.domain.interactors.article.Article
+import com.switchcasetech.domain.interactors.categories.Category
 import com.switchcasetech.domain.interactors.user.User
 import com.switchcasetech.domain.interactors.user.UserDataRequest
 import retrofit2.http.Body
@@ -38,4 +39,7 @@ interface Api {
 
     @GET("categories")
     suspend fun getCategories() : ApiResponse<List<CategoriesEntity>>
+
+    @GET("categorybyid/{category}")
+    suspend fun getCategory(@Path("category") categort : String): ApiResponse<Category>
 }

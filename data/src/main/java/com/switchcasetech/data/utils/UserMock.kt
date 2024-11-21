@@ -8,42 +8,48 @@ data class UserMock(
         name = "Jose Huaycochea",
         mail = "joseh@gmail.com",
         genre = "M",
-        imageUrl = null
+        imageUrl = null,
+        rate = 5
     ),
     val user2: User = User(
         userId = 2,
         name = "Sebastian Castro",
         mail = "seb.castro@gmail.com",
         genre = "M",
-        imageUrl = null
+        imageUrl = null,
+        rate = 5
     ),
     val user3: User = User(
         userId = 2,
         name = "Alonso Pinto",
         mail = "apc@gmail.com",
         genre = "M",
-        imageUrl = null
+        imageUrl = null,
+        rate = 5
     ),
     val user4: User = User(
         userId = 4,
         name = "Coren Ancco",
         mail = "coreanc@gmail.com",
         genre = "F",
-        imageUrl = null
+        imageUrl = null,
+        rate = 4
     ),
     val user5: User = User(
         userId = 5,
         name = "Alonso Calderón",
         mail = "alonsocald@gmail.com",
         genre = "M",
-        imageUrl = null
+        imageUrl = null,
+        rate = 3
     ),
     val user6: User = User(
         userId = 6,
         name = "Joseph Joestar",
         mail = "jojo@gmail.com",
         genre = "M",
-        imageUrl = null
+        imageUrl = null,
+        rate = 2
     ),
 ){
     fun returnUser(id : Int) : User{

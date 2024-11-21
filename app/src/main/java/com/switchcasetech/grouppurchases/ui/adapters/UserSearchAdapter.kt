@@ -29,6 +29,7 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
     override fun onBindViewHolder(holder: UserRowViewHolder, position: Int) {
         with(holder){
             with(items[position]){
+                binding.ratingUserStars.rating = rate.toFloat()
                 when(userType){
                     "G" -> {
                         if(isAutoMatch){
@@ -37,9 +38,9 @@ class UserSearchAdapter(private val items: ArrayList<User>, private val context 
                             },3000)
                             binding.cardUserState.visibility = View.GONE
                         } else{
-                            binding.userSearchId.setTextColor(context.getColor(R.color.soft_white))
+                            /*binding.userSearchId.setTextColor(context.getColor(R.color.soft_white))
                             binding.userSearchName.setTextColor(context.getColor(R.color.soft_white))
-                            binding.txtPrInvConfirm.setTextColor(context.getColor(R.color.soft_white))
+                            binding.txtPrInvConfirm.setTextColor(context.getColor(R.color.soft_white))*/
                         }
                         binding.imgUserSearchStateIcon.setImageResource(R.drawable.icon_send)
                         binding.cardUserState.background.setTint(context.resources.getColor(R.color.blue_ready))

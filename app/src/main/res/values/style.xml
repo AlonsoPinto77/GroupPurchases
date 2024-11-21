@@ -43,6 +43,12 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">normal</item>
     </style>
+    <style name="group_automatch_style">
+        <item name="android:textColor">@color/soft_black</item>
+        <item name="android:textSize">@dimen/group_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
     <style name="login_to_register">
         <item name="android:textColor">@color/alternative_brown</item>
         <item name="android:textSize">@dimen/skip_text_dimen</item>
@@ -182,5 +188,9 @@
         <item name="android:textSize">@dimen/article_price_group_text_dimen</item>
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">bold</item>
+    </style>
+    <style name="RatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">@color/rate_gray</item>
+        <item name="colorControlActivated">@color/rate_yellow</item>
     </style>
 </resources>

@@ -69,8 +69,8 @@ class ArticleDetailFragment: Fragment() {
         bottomSheetBehavior.isHideable = true
         bottomSheetBehavior.addBottomSheetCallback(object : BottomSheetCallback() {
             override fun onStateChanged(bottomSheet: View, newState: Int) {
-                if (newState == BottomSheetBehavior.STATE_HIDDEN) {
-                    //cleanResultView()
+                if (newState == BottomSheetBehavior.STATE_EXPANDED) {
+                    showCustomDialogPaymentGroup()
                 }
             }
 
@@ -93,6 +93,13 @@ class ArticleDetailFragment: Fragment() {
             bundle.putSerializable("finalPrice", finalIdvPrice)
             showCustomDialogPaymentIndv(bundle)
         }
+
+        binding.headerArticle.imgIconBack.setImageResource(R.drawable.ic_left_arrow)
+        binding.headerArticle.imgIconBack.visibility = View.VISIBLE
+        binding.headerArticle.imgIconBack.setOnClickListener{
+            findNavController().navigate(R.id.action_articleDetailFragment_to_homeFragment)
+        }
+
         observeArticle()
         observeUsersState(bundle!!)
     }
@@ -162,7 +169,7 @@ class ArticleDetailFragment: Fragment() {
         builder.show()
     }
 
-    fun showCustomDialogPaymentGroup(bundle : Bundle){
+    fun showCustomDialogPaymentGroup(){
         val view = layoutInflater.inflate(R.layout.view_dialog_pay_method, null)
         val builder = AlertDialog.Builder(this.requireContext(), R.style.CustomAlertDialog)
             .setView(view)
@@ -174,15 +181,10 @@ class ArticleDetailFragment: Fragment() {
                 val rbtnCardSlected = view.findViewById<RadioButton>(R.id.rbtnCreditCard)
                 rbtnCardSlected.isChecked = true
                 confirmButton.setOnClickListener {
-                    binding.loadingArticleItemView.textView.text = getString(R.string.txt_loading_group)
-                    binding.loadingArticleItemView.root.visibility = View.VISIBLE
-                    Handler().postDelayed({
-                        findNavController().navigate(R.id.action_articleDetailFragment_to_successPurchaseFragment, bundle)
-                    },3000)
                     this.dismiss()
                 }
                 rejectButton.setOnClickListener {
-                    findNavController().navigate(R.id.action_autoMatchFragment_to_homeFragment)
+                    findNavController().navigate(R.id.action_articleDetailFragment_to_homeFragment)
                     this.dismiss()
                 }
             }
@@ -211,6 +213,8 @@ class ArticleDetailFragment: Fragment() {
                     binding.groupPurLayout.recyclerUserSearchInv.adapter = usersAdapter
                     var updateUserCount = object :  Runnable{
                         override fun run() {
+                            if(!isAdded)
+                                return
                             var userCount = sharedUtils.getUserCount(requireContext())
                             if(userCount >= 5 && !switchHandlerFlag){
                                 switchHandlerFlag = true
@@ -221,7 +225,6 @@ class ArticleDetailFragment: Fragment() {
                                     bundle.putSerializable("articleId", articleId)
                                     bundle.putSerializable("finalPrice", finalIdvPrice)
                                     findNavController().navigate(R.id.action_articleDetailFragment_to_successPurchaseFragment, bundle)
-
                                 },4000)
                             }
                             countHandler!!.postDelayed(this, 1000)

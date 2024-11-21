@@ -19,4 +19,14 @@ class CategoryRepositoryImpl(private val api: Api): CategoryRepository {
             return cm.getCategories()
         }
     }
+
+    override suspend fun getCategoryById(category: String): Category {
+        return try{
+            val categoryItem = api.getCategory(category).data
+            return categoryItem
+        } catch (e : Exception){
+            val cm = CategoryMock()
+            return cm.getGategoryById(category)
+        }
+    }
 }

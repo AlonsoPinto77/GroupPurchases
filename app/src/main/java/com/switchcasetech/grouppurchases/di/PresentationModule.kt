@@ -3,6 +3,7 @@ package com.switchcasetech.grouppurchases.di
 import com.switchcasetech.data.di.networkModule
 import com.switchcasetech.data.di.repositoryModule
 import com.switchcasetech.domain.di.interactionModule
+import com.switchcasetech.grouppurchases.ui.home.CategoryObjectViewModel
 import com.switchcasetech.grouppurchases.ui.home.HomeDefaultViewModel
 import com.switchcasetech.grouppurchases.ui.home.HomeViewModel
 import com.switchcasetech.grouppurchases.ui.introduction.WizardOneFragment
@@ -29,6 +30,7 @@ val presentationModule = module {
     viewModel { WizardTwoViewModel(get()) }
     viewModel { LoginViewModel() }
     viewModel { SignUpViewModel() }
+    viewModel { CategoryObjectViewModel(get(), get())}
     viewModel { HomeDefaultViewModel(get()) }
     viewModel { ArticleDetailViewModel(get()) }
     viewModel { AutoMatchViewModel(get()) }
