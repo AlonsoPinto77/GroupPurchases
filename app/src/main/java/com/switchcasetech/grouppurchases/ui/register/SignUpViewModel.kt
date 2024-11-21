@@ -18,12 +18,12 @@ class SignUpViewModel : ViewModel(){
     fun onSignUpWithGoogle(idToken: String){
         viewModelScope.launch(Dispatchers.IO) {
             val firebaseCredential = GoogleAuthProvider.getCredential(idToken, null)
-            Firebase.auth.currentUser!!.linkWithCredential(firebaseCredential).addOnCompleteListener {
-
-                viewModelScope.launch(Dispatchers.Main) {
-                    _isLoading.value = true
+            Firebase.auth.signInWithCredential(firebaseCredential).addOnCompleteListener {
+                if (it.isSuccessful){
+                    viewModelScope.launch(Dispatchers.Main) {
+                        _isLoading.value = true
+                    }
                 }
-
             }
         }
     }
