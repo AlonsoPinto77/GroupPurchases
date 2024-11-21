@@ -67,6 +67,7 @@
     </com.google.android.material.textfield.TextInputLayout>
 
     <ScrollView
+        android:id="@+id/scrollView3"
         android:layout_width="match_parent"
         android:layout_height="0dp"
         android:layout_marginStart="16dp"
@@ -89,6 +90,21 @@
             tools:itemCount="10"
             tools:listitem="@layout/row_result_users_search" />
     </ScrollView>
+
+    <include
+        android:id="@+id/viewSearchState"
+        layout="@layout/view_search_user_state"
+        android:layout_width="wrap_content"
+        android:layout_height="0dp"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/btnLetsGo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtUserSearch" />
 
     <include
         android:id="@+id/loadingUsersView"

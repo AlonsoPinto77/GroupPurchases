@@ -189,6 +189,14 @@
         <item name="fontFamily">@font/lato</item>
         <item name="android:textStyle">bold</item>
     </style>
+
+    <style name="search_user_state_style">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
     <style name="RatingBar" parent="Theme.AppCompat">
         <item name="colorControlNormal">@color/rate_gray</item>
         <item name="colorControlActivated">@color/rate_yellow</item>

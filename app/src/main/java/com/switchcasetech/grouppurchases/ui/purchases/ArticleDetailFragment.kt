@@ -155,6 +155,7 @@ class ArticleDetailFragment: Fragment() {
                 confirmButton.setOnClickListener {
                     binding.loadingArticleItemView.textView.text = getString(R.string.txt_loading_group)
                     binding.loadingArticleItemView.root.visibility = View.VISIBLE
+                    binding.fabCart.visibility = View.GONE
                     binding.loadingArticleItemView.loadingGroupAnim.setAnimation(R.raw.lottie_loading_categories)
                     binding.loadingArticleItemView.loadingGroupAnim.playAnimation()
                     Handler().postDelayed({

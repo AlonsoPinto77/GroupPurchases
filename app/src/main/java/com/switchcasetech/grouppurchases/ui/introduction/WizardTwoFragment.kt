@@ -60,6 +60,7 @@ class WizardTwoFragment : Fragment() {
                 false
             }
         }
+        binding.viewSearchState.root.visibility = View.VISIBLE
 
         observeUsersState()
         initComponent()
@@ -88,7 +89,13 @@ class WizardTwoFragment : Fragment() {
                 is Resource.Success -> {
                     lottie.pauseAnimation()
                     binding.loadingUsersView.root.visibility= View.GONE
-
+                    if(state.data!!.isNotEmpty()){
+                        binding.viewSearchState.root.visibility = View.GONE
+                    } else{
+                        binding.viewSearchState.lottieSearchState.setAnimation(R.raw.lottie_empty_search)
+                        binding.viewSearchState.root.visibility = View.VISIBLE
+                        binding.viewSearchState.txtSearchUserState.text = getString(R.string.txt_user_search_state_empty)
+                    }
                     wizardTwoViewModel.userArray.clear()
                     wizardTwoViewModel.userArray.addAll(state.data!!)
                     userSearchAdapter.notifyDataSetChanged()
