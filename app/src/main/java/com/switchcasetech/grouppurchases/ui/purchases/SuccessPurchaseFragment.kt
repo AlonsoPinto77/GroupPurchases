@@ -6,9 +6,11 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import com.bumptech.glide.Glide
 import com.switchcasetech.domain.common.Resource
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentSuccessPurchaseBinding
 import com.switchcasetech.grouppurchases.utils.SharedUtils
@@ -19,6 +21,8 @@ class SuccessPurchaseFragment : Fragment() {
     private lateinit var binding : FragmentSuccessPurchaseBinding
     private var finalPrice = 0.0
     private val sharedUtils : SharedUtils by inject()
+
+    private val sharedVM: MainViewModel by activityViewModels()
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -34,6 +38,9 @@ class SuccessPurchaseFragment : Fragment() {
         val bundle = arguments
         var articleId = 1
         sharedUtils.setUserCount(requireContext(), 0)
+
+        sharedVM.changeStatusBottomBar(false)
+
         if(bundle != null){
             articleId = bundle.getSerializable("articleId") as Int
             finalPrice = bundle.getSerializable("finalPrice") as Double

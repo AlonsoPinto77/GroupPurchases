@@ -5,12 +5,16 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.databinding.FragmentPagesContainerBinding
 import com.switchcasetech.grouppurchases.extensions.SwipeDisabledViewPager
 import com.switchcasetech.grouppurchases.ui.adapters.ViewPagerAdapter
 
 class PagesContainerFragment: Fragment() {
     lateinit var binding: FragmentPagesContainerBinding
+
+    private val sharedVM: MainViewModel by activityViewModels()
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -24,6 +28,8 @@ class PagesContainerFragment: Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        sharedVM.changeStatusBottomBar(false)
 
         val pageAdapter = ViewPagerAdapter(childFragmentManager)
         pageAdapter.addFragment(IntroductionFragment())

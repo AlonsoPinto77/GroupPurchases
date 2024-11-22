@@ -7,9 +7,11 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import com.google.firebase.auth.ktx.auth
 import com.google.firebase.ktx.Firebase
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentSignupBinding
 import com.switchcasetech.grouppurchases.utils.GoogleCredential
@@ -20,6 +22,8 @@ class SignUpFragment : Fragment() {
     private lateinit var binding: FragmentSignupBinding
 
     private lateinit var googleCredential: GoogleCredential
+
+    private val sharedVM: MainViewModel by activityViewModels()
 
     override fun onCreateView(
         inflater: LayoutInflater,
@@ -32,6 +36,8 @@ class SignUpFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        sharedVM.changeStatusBottomBar(false)
 
         googleCredential = GoogleCredential(
             requireActivity(),

@@ -16,6 +16,7 @@ import android.widget.Toast
 import androidx.activity.addCallback
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.bottomsheet.BottomSheetBehavior
@@ -25,6 +26,7 @@ import com.google.android.material.carousel.CarouselSnapHelper
 import com.switchcasetech.domain.common.Resource
 import com.switchcasetech.domain.interactors.user.User
 import com.switchcasetech.grouppurchases.MainActivity
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentArticleDetailBinding
 import com.switchcasetech.grouppurchases.databinding.FragmentIntroductionBinding
@@ -48,6 +50,8 @@ class ArticleDetailFragment: Fragment() {
     private lateinit var usersAdapter: UserSearchAdapter
     private var countHandler : Handler? = null
 
+    private val sharedVM: MainViewModel by activityViewModels()
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -63,6 +67,9 @@ class ArticleDetailFragment: Fragment() {
         countHandler = Handler()
         if(bundle != null)
             articleId = bundle.getSerializable("articleId") as Int
+
+        sharedVM.changeStatusBottomBar(false)
+
         articleDetailViewModel.getArticleById(articleId)
         binding.groupPurLayout.recyclerUserSearchInv.layoutManager = LinearLayoutManager(requireContext())
         bottomSheetBehavior = BottomSheetBehavior.from(binding.purchaseView)

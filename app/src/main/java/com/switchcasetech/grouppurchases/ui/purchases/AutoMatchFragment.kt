@@ -11,10 +11,12 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AlertDialog
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
 import androidx.navigation.fragment.findNavController
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.switchcasetech.domain.common.Resource
 import com.switchcasetech.domain.interactors.user.User
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentAutomatchBinding
 import com.switchcasetech.grouppurchases.ui.adapters.UserSearchAdapter
@@ -28,6 +30,8 @@ class AutoMatchFragment : Fragment() {
     private var finalPrice = 0.0
     private lateinit var usersAdapter: UserSearchAdapter
 
+    private val sharedVM: MainViewModel by activityViewModels()
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -39,6 +43,9 @@ class AutoMatchFragment : Fragment() {
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
+
+        sharedVM.changeStatusBottomBar(false)
+
         binding.recyclerUsersAutoMatch.layoutManager = LinearLayoutManager(requireContext())
         binding.lottieSearchingUsers.playAnimation()
         showCustomDialogPayment()

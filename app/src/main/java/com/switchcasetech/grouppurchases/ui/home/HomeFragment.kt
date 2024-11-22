@@ -6,11 +6,13 @@ import android.view.View
 import android.view.ViewGroup
 import android.widget.Toast
 import androidx.fragment.app.Fragment
+import androidx.fragment.app.activityViewModels
 import androidx.viewpager2.widget.ViewPager2
 import com.bumptech.glide.Glide
 import com.google.android.material.tabs.TabLayoutMediator
 import com.switchcasetech.domain.common.Resource
 import com.switchcasetech.domain.interactors.categories.Category
+import com.switchcasetech.grouppurchases.MainViewModel
 import com.switchcasetech.grouppurchases.R
 import com.switchcasetech.grouppurchases.databinding.FragmentHomeBinding
 import com.switchcasetech.grouppurchases.ui.adapters.CategoryTabsAdapter
@@ -28,6 +30,8 @@ class HomeFragment: Fragment() {
     private lateinit var viewPager: ViewPager2
     private var categoryArray = ArrayList<Category>()
 
+    private val sharedVM: MainViewModel by activityViewModels()
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
@@ -40,6 +44,8 @@ class HomeFragment: Fragment() {
     }
 
     override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        sharedVM.changeStatusBottomBar(true)
+
         Glide.with(this)
             .load(R.drawable.join_to_save_logo)
             .circleCrop()
