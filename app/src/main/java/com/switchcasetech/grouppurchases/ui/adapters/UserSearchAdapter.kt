@@ -35,7 +35,7 @@ class UserSearchAdapter(private var items: ArrayList<User>, private val context 
                         if(isAutoMatch){
                             Handler().postDelayed({
                                 binding.txtPrInvConfirm.visibility = View.VISIBLE
-                            },3000)
+                            },2000)
                             binding.cardUserState.visibility = View.GONE
                         } else{
                             /*binding.userSearchId.setTextColor(context.getColor(R.color.soft_white))

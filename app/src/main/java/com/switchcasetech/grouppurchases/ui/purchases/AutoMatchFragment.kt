@@ -121,14 +121,14 @@ class AutoMatchFragment : Fragment() {
                         binding.lottieSearchingUsers.playAnimation()
                         binding.txtAutomatchState.text = getString(R.string.txt_automatch_state_confirm_waiting)
                         binding.recyclerUsersAutoMatch.adapter = usersAdapter
-                    }, 5000)
+                    }, 2000)
                     Handler().postDelayed({
                         binding.txtAutomatchState.text = getString(R.string.txt_automatch_state_ready)
                         binding.loadingGroupPur.textView.text = getString(R.string.txt_loading_group)
                         binding.loadingGroupPur.root.visibility = View.VISIBLE
                         binding.loadingGroupPur.loadingGroupAnim.setAnimation(R.raw.lottie_loading_categories)
                         binding.loadingGroupPur.loadingGroupAnim.playAnimation()
-                    }, 8000)
+                    }, 6000)
                     Handler().postDelayed({
                         bundle.putSerializable("articleId", articleId)
                         bundle.putSerializable("finalPrice", finalPrice )

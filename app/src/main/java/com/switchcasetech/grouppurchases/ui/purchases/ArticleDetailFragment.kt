@@ -226,6 +226,7 @@ class ArticleDetailFragment: Fragment() {
                             var userCount = sharedUtils.getUserCount(requireContext())
                             if(userCount >= 5 && !switchHandlerFlag){
                                 switchHandlerFlag = true
+                                sharedUtils.setUserCount(requireContext(), 0)
                                 binding.loadingArticleItemView.textView.text = getString(R.string.txt_loading_group)
                                 binding.groupPurLayout.groupLoadingView.loadingGroupAnim.setAnimation(R.raw.lottie_loading_categories)
                                 binding.groupPurLayout.groupLoadingView.root.visibility = View.VISIBLE
@@ -235,7 +236,7 @@ class ArticleDetailFragment: Fragment() {
                                     findNavController().navigate(R.id.action_articleDetailFragment_to_successPurchaseFragment, bundle)
                                 },4000)
                             }
-                            countHandler!!.postDelayed(this, 1000)
+                            countHandler!!.postDelayed(this, 2000)
                         }
                     }
                     countHandler!!.post(updateUserCount)

@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">GroupPurchases</string>
+    <string name="app_name">Join2Save</string>
     <string name="action_settings">Settings</string>
     <!-- Strings used for fragments for navigation -->
     <string name="first_fragment_label">First Fragment</string>
@@ -133,7 +133,7 @@
     <string name="txt_payment_method">Selecciona tu forma de pago</string>
     <string name="txt_credit_card_one_title">Tarjeta 1 [Débito]</string>
     <string name="txt_add_credit_card">Agregar Tarjeta</string>
-    <string name="txt_credit_card_one_contains">****\t\t\t****\t\t\t****\t\t\t1234</string>
+    <string name="txt_credit_card_one_contains">****\t\t****\t\t****\t\t1234</string>
     <string name="txt_btn_reject_purchase_group">Cancelar</string>
 
 

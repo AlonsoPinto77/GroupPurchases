@@ -43,7 +43,8 @@ class WizardTwoFragment : Fragment() {
             var searchName = if(binding.txtUserSearchInputEditText.text.toString().isNotBlank())
             binding.txtUserSearchInputEditText.text.toString().toLowerCase()
                 else ""
-            wizardTwoViewModel.getUsersbyName(searchName)
+            if(searchName !="" && searchName.isNotBlank())
+                wizardTwoViewModel.getUsersbyName(searchName)
         }
 
         binding.txtUserSearchInputEditText.setOnEditorActionListener { v, actionId, event ->
@@ -53,7 +54,8 @@ class WizardTwoFragment : Fragment() {
                 var searchName = if(binding.txtUserSearchInputEditText.text.toString().isNotBlank())
                     binding.txtUserSearchInputEditText.text.toString().toLowerCase()
                 else ""
-                wizardTwoViewModel.getUsersbyName(searchName)
+                if(searchName !="" && searchName.isNotBlank())
+                    wizardTwoViewModel.getUsersbyName(searchName)
 
                 true
             } else {
