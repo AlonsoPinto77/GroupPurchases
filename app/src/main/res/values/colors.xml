@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools">
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="green_purchase">#e8fafb</color>
+    <color name="g_black">#171717</color>
+    <color name="blue_ready">#105dfb</color>
+    <color name="contrasting_gray">#777777</color>
+    <color name="notable_gray">#BDBCBC</color>
+    <color name="registry_gray">#ABABAB</color>
+    <color name="icons_gray">#AAAAAA</color>
+    <color name="offer_red">#AAFA0202</color>
+    <color name="header_search_green">#AA007B07</color>
+    <color name="fab_lucky_red">#E46767</color>
+    <color name="matching_yellow">#CD8200</color>
+    <color name="loading_tranparency_gray">#F8777777</color>
+    <color name="loading_tranparency_gray_less">#CAC8C8</color>
+    <color name="alternative_brown">#401C04</color>
+    <color name="button_contrasting_gray">#777777</color>
+    <color name="soft_black">#272020</color>
+    <color name="soft_white">#EDEAD9</color>
+    <color name="rate_yellow">#F6B200</color>
+    <color name="rate_gray">#4E4D4D</color>
+    <color name="row_user_gray">#EBC1D1D4</color>
 </resources>

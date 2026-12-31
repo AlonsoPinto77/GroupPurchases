@@ -1,3 +1,23 @@
 <resources>
     <dimen name="fab_margin">16dp</dimen>
+    <dimen name="introduction_title_dimen">25sp</dimen>
+    <dimen name="skip_text_dimen">15sp</dimen>
+    <dimen name="intro_row_title_dimen">15sp</dimen>
+    <dimen name="intro_row_content_dimen">12sp</dimen>
+    <dimen name="introduction_row_number_dimen">35sp</dimen>
+    <dimen name="alternative_text_dimen">18sp</dimen>
+    <dimen name="login_register_tiles_dimen">18sp</dimen>
+    <dimen name="signin_register_text_dimen">12sp</dimen>
+    <dimen name="search_bar_text_dimen">16sp</dimen>
+    <dimen name="search_and_filter_btn_text_dimen">12sp</dimen>
+    <dimen name="attention_area_text_dimen">14sp</dimen>
+    <dimen name="btn_config_text_dimen">14sp</dimen>
+    <dimen name="article_name_text_dimen">14sp</dimen>
+    <dimen name="article_price_ind_dimen">18sp</dimen>
+    <dimen name="article_price_group_text_dimen">18sp</dimen>
+    <dimen name="article_price_group_text_dimen_tile">18sp</dimen>
+    <dimen name="article_price_group_desc_text_dimen">35sp</dimen>
+    <dimen name="article_name_detail">25sp</dimen>
+    <dimen name="group_state_dimen">15sp</dimen>
+    <dimen name="loading_state_dimen">16sp</dimen>
 </resources>

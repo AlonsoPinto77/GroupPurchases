@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/home_menu"
+        android:title="Home"
+        android:icon="@drawable/icon_home_bar"/>
+
+    <item
+        android:id="@+id/favorites_menu"
+        android:title="Favoritos"
+        android:icon="@drawable/icon_hearth_bar"/>
+
+    <item
+        android:id="@+id/setting_menu"
+        android:title="Ajustes"
+        android:icon="@drawable/icon_settings_bar"/>
+</menu>

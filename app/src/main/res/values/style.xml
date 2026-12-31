@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="splash_slogan_style">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="introduction_title_style">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/introduction_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="introduction_row_title_style">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="introduction_desc_style">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="group_purchase_desc_style">
+        <item name="android:textColor">@color/soft_white</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="custom_dialog_desc">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+    </style>
+    <style name="group_state_style">
+        <item name="android:textColor">@color/soft_white</item>
+        <item name="android:textSize">@dimen/group_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="group_automatch_style">
+        <item name="android:textColor">@color/soft_black</item>
+        <item name="android:textSize">@dimen/group_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="login_to_register">
+        <item name="android:textColor">@color/alternative_brown</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="login_register_specialist_text_google">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/alternative_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="login_register_specialist_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/alternative_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="automatch_dialog_buttons_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/search_and_filter_btn_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="buttons_ready_text">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="login_register_button_text">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">@dimen/signin_register_text_dimen</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+    <style name="ShapeAppearanceOverlay.MyApp.TextInputLayout.Rounded" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">30dp</item>
+    </style>
+    <style name="LoginTextInputLayoutStyle" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.Dense">
+        <item name="boxStrokeColor">#fff</item>
+        <item name="boxStrokeWidth">4dp</item>
+    </style>
+    <style name="roundedCornersImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10%</item>
+    </style>
+
+    <style name="article_name_top">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="article_price_group">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_group_desc">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textSize">@dimen/article_price_group_desc_text_dimen</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_group_tile">
+        <item name="android:textColor">@color/offer_red</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen_tile</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="article_price_individual">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_name_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="article_price_individual_desc">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_ind_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="TextLabel" parent="TextAppearance.Design.Hint">
+        <item name="android:textSize">5sp</item>
+    </style>
+
+    <style name="article_name_top_detail">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_detail</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="information_purchase_title">
+        <item name="android:textColor">@color/g_black</item>
+        <item name="android:textSize">@dimen/article_name_detail</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="information_purchase_style">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_ind_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="loading_state_style">
+        <item name="android:textColor">@color/green_purchase</item>
+        <item name="android:textSize">@dimen/loading_state_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="CustomAlertDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/popup_background</item>
+    </style>
+
+    <style name="credit_card_info">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/skip_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="credit_card_content">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/article_price_group_text_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="search_user_state_style">
+        <item name="android:textColor">@color/contrasting_gray</item>
+        <item name="android:textSize">@dimen/intro_row_title_dimen</item>
+        <item name="fontFamily">@font/lato</item>
+        <item name="android:textStyle">normal</item>
+    </style>
+
+    <style name="RatingBar" parent="Theme.AppCompat">
+        <item name="colorControlNormal">@color/rate_gray</item>
+        <item name="colorControlActivated">@color/rate_yellow</item>
+    </style>
+</resources>
