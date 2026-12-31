@@ -8,6 +8,12 @@ java {
     targetCompatibility = JavaVersion.VERSION_17
 }
 
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
+    }
+}
+
 dependencies{
     implementation ("org.jetbrains.kotlin:kotlin-stdlib:${project.property("kotlinVersion")}")
     implementation ("com.android.support:multidex:1.0.3")
